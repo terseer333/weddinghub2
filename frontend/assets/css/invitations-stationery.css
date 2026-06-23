@@ -1,0 +1,30 @@
+/* Extracted from invitations-stationery.html */
+
+body { background-color: #FCFBF7; color: #1b1c1a; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 10px 30px -10px rgba(140, 75, 85, 0.08);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(180deg, #d4af37 0%, #735c00 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-champagne {
+            background: linear-gradient(to bottom, #d4af37, #b8860b);
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-champagne:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(115, 92, 0, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+body {
+      min-height: max(884px, 100dvh);
+    }

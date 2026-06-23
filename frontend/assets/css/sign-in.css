@@ -1,0 +1,24 @@
+/* Extracted from sign-in.html */
+
+.glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        box-shadow: 0 8px 32px 0 rgba(115, 92, 0, 0.08);
+      }
+      .ivory-texture {
+        background-color: #faf9f5;
+        background-image: url("https://www.transparenttextures.com/patterns/linen.png");
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      input:focus {
+        outline: none;
+        box-shadow: 0 0 0 2px rgba(115, 92, 0, 0.1);
+      }
+
+body {
+      min-height: max(884px, 100dvh);
+    }

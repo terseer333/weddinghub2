@@ -1,0 +1,25 @@
+/* Extracted from gallery-management.html */
+
+.glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .soft-glow-primary {
+            box-shadow: 0 10px 40px -10px rgba(115, 92, 0, 0.12);
+        }
+        .soft-glow-secondary {
+            box-shadow: 0 10px 40px -10px rgba(140, 75, 85, 0.12);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+body {
+      min-height: max(884px, 100dvh);
+    }

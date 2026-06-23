@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Welcome to WeddingHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../assets/css/welcome.css"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#e9c349",
+                        "tertiary": "#70585b",
+                        "primary": "#735c00",
+                        "inverse-surface": "#2f312e",
+                        "secondary": "#8c4b55",
+                        "tertiary-container": "#c9acaf",
+                        "on-tertiary-container": "#554042",
+                        "on-secondary-fixed": "#3a0915",
+                        "surface-tint": "#735c00",
+                        "on-tertiary-fixed": "#281719",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#feaab6",
+                        "on-primary-container": "#554300",
+                        "tertiary-fixed-dim": "#debfc2",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-dim": "#dbdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#d0c5af",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e3e2df",
+                        "secondary-fixed": "#ffd9dd",
+                        "outline": "#7f7663",
+                        "on-secondary-fixed-variant": "#70343e",
+                        "surface": "#faf9f5",
+                        "secondary-fixed-dim": "#ffb2bc",
+                        "primary-container": "#d4af37",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#7a3c46",
+                        "on-primary-fixed": "#241a00",
+                        "on-tertiary-fixed-variant": "#574144",
+                        "on-background": "#1b1c1a",
+                        "surface-container-highest": "#e3e2df",
+                        "surface-bright": "#faf9f5",
+                        "on-surface": "#1b1c1a",
+                        "error": "#ba1a1a",
+                        "surface-container": "#efeeea",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#fbdbde",
+                        "surface-container-high": "#e9e8e4",
+                        "on-primary-fixed-variant": "#574500",
+                        "surface-container-low": "#f4f4f0",
+                        "primary-fixed": "#ffe088",
+                        "inverse-on-surface": "#f2f1ed",
+                        "background": "#faf9f5",
+                        "on-surface-variant": "#4d4635"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "stack-xl": "64px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "stack-xs": "4px"
+                    },
+                    "fontFamily": {
+                        "caption": ["Montserrat"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "label-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Anchor (Shared Component Logic) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 h-20 flex items-center justify-between px-margin-mobile md:px-margin-desktop shadow-sm shadow-primary/10">
+<div class="flex items-center gap-stack-sm">
+<span class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary tracking-tight">WeddingHub</span>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors duration-300 active:scale-95">help_outline</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary">person</span>
+</div>
+</div>
+</header>
+<main class="relative min-h-screen pt-20 flex flex-col items-center justify-center overflow-hidden">
+<!-- Atmospheric Background Background Layer -->
+<div class="absolute inset-0 z-0">
+<div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-primary-fixed-dim/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[500px] h-[500px] bg-secondary-fixed/10 rounded-full blur-[100px]"></div>
+</div>
+<section class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center min-h-[calc(100vh-80px)]">
+<!-- Visual Anchor -->
+<div class="md:col-span-7 h-[400px] md:h-[600px] rounded-xl overflow-hidden shadow-2xl shadow-primary/5 border border-outline-variant/20 animate-entrance relative">
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent z-10"></div>
+<img alt="Wedding Couple Hero Image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtiF0tQlS5XN0xTi4l5uYyR8Hnesiws3nARW4Z6HbBQHRSTC94OBfv92WSfhH92n-aksWVZQudE7lB-kbdFSL9fQetEiOB8ZqloE5SXo-JY44fcabUe2F9U3vQXHJT6O-UkGwX0DiBDREB9lvkJ8NxRCZKGQbBehSAz2U2p7hPTKPx7Ph-JTZogW0VVtIsHgSx0keANBYoAZY2H9B-uwr545VVsdsE4Ez4oPrqEGv8jlIhnOWWSyxRT6w"/>
+</div>
+<!-- Content Card -->
+<div class="md:col-span-5 flex flex-col justify-center gap-stack-lg -mt-10 md:mt-0 md:-ml-12 z-20">
+<div class="glass-card soft-glow p-stack-xl md:p-12 rounded-xl border border-outline-variant/30 flex flex-col gap-stack-md">
+<div class="flex flex-col gap-stack-sm">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-[0.2em]">The Journey Begins</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-headline-lg text-on-surface leading-tight">Welcome to the Family</h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        We're honored to accompany you on this magical journey. From the first guest list to the final dance, every detail of your dream wedding starts right here.
+                    </p>
+<div class="mt-stack-md flex flex-col gap-stack-md w-full">
+<!-- Primary CTA -->
+<button class="group relative flex items-center justify-center gap-stack-sm px-10 py-5 bg-gradient-to-b from-primary-container to-primary text-on-primary rounded-lg font-label-md text-label-md transition-all duration-300 hover:shadow-xl hover:shadow-primary/20 active:scale-95 overflow-hidden" onclick="window.location.href='dashboard.html'">
+<span class="relative z-10">Start Planning</span>
+<span class="material-symbols-outlined relative z-10 transition-transform group-hover:translate-x-1">arrow_forward</span>
+<div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+<!-- Secondary CTA -->
+<button class="flex items-center justify-center gap-stack-sm px-10 py-5 bg-transparent border border-secondary text-secondary rounded-lg font-label-md text-label-md transition-all duration-300 hover:bg-secondary/5 active:scale-95">
+<span>Explore Templates</span>
+<span class="material-symbols-outlined">auto_awesome</span>
+</button>
+</div>
+<!-- Decorative Divider -->
+<div class="flex items-center gap-stack-md mt-stack-md">
+<div class="h-[0.5px] flex-1 bg-gradient-to-r from-transparent via-outline-variant to-transparent"></div>
+<span class="font-caption text-caption text-outline">Since 2024</span>
+<div class="h-[0.5px] flex-1 bg-gradient-to-r from-transparent via-outline-variant to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating Atmosphere Particles (Interactive) -->
+<div class="absolute inset-0 pointer-events-none z-0" id="particle-container"></div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-stack-xl bg-surface-bright border-t border-outline-variant/10">
+<div class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col items-center gap-stack-md">
+<span class="font-headline-md text-headline-md text-primary">WeddingHub</span>
+<div class="flex flex-wrap justify-center gap-x-stack-lg gap-y-stack-sm">
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Help Center</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-caption text-secondary">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Create floating particles
+        function createParticles() {
+            const container = document.getElementById('particle-container');
+            const particleCount = 12;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                const size = Math.random() * 4 + 2;
+                const duration = Math.random() * 20 + 10;
+                const delay = Math.random() * 5;
+                
+                particle.className = 'absolute bg-primary/20 rounded-full';
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                particle.style.opacity = '0';
+                
+                particle.animate([
+                    { transform: 'translateY(0) scale(0.5)', opacity: 0 },
+                    { transform: `translateY(-${Math.random() * 200 + 100}px) scale(1)`, opacity: 0.4, offset: 0.5 },
+                    { transform: `translateY(-${Math.random() * 400 + 300}px) scale(0.2)`, opacity: 0 }
+                ], {
+                    duration: duration * 1000,
+                    delay: delay * 1000,
+                    iterations: Infinity,
+                    easing: 'ease-in-out'
+                });
+                
+                container.appendChild(particle);
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', createParticles);
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

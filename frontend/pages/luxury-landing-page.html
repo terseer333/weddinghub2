@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WeddingHub | Your Timeless Love, Beautifully Shared</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb2bc",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#4d4635",
+                        "outline": "#7f7663",
+                        "on-secondary-fixed-variant": "#70343e",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-highest": "#e3e2df",
+                        "inverse-surface": "#2f312e",
+                        "on-tertiary-fixed-variant": "#574144",
+                        "surface-container-high": "#e9e8e4",
+                        "on-tertiary-container": "#554042",
+                        "tertiary-fixed-dim": "#debfc2",
+                        "surface": "#faf9f5",
+                        "tertiary": "#70585b",
+                        "tertiary-fixed": "#fbdbde",
+                        "on-surface": "#1b1c1a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d0c5af",
+                        "surface-dim": "#dbdad6",
+                        "on-secondary-fixed": "#3a0915",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-container": "#7a3c46",
+                        "surface-container": "#efeeea",
+                        "on-primary-fixed": "#241a00",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-background": "#1b1c1a",
+                        "surface-tint": "#735c00",
+                        "inverse-primary": "#e9c349",
+                        "primary-fixed-dim": "#e9c349",
+                        "primary": "#735c00",
+                        "surface-container-low": "#f4f4f0",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#281719",
+                        "secondary": "#8c4b55",
+                        "inverse-on-surface": "#f2f1ed",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#574500",
+                        "background": "#faf9f5",
+                        "primary-container": "#d4af37",
+                        "secondary-container": "#feaab6",
+                        "on-primary-container": "#554300",
+                        "tertiary-container": "#c9acaf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-xl": "64px",
+                        "stack-sm": "8px",
+                        "stack-xs": "4px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Montserrat"],
+                        "caption": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<link rel="stylesheet" href="../assets/css/luxury-landing-page.css"/>
+</head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-2xl md:hidden cursor-pointer">menu</span>
+<span class="font-display-lg text-display-lg-mobile md:text-headline-lg text-primary tracking-tight">WeddingHub</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-primary font-bold" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#features">Features</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#templates">Templates</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#pricing">Pricing</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:block font-label-md text-label-md text-primary border border-primary/20 px-6 py-2 rounded-full hover:bg-primary/5 transition-all">Log In</button>
+<button class="champagne-gradient text-white font-label-md text-label-md px-6 py-2 rounded-full shadow-lg active:scale-95 transition-transform">Get Started</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[90vh] md:h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="A romantic couple embracing under a classic architectural archway, warm golden sunlight streaming through sheer drapes, Ivory and Gold color palette." class="w-full h-full object-cover brightness-95" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgncZlH14kBWyUNMoBP3Xpl_GMJlQgHiWeHM9bEigs3R3o0xryWmmSVgcqXjBQSLRBnAreQuGbvlLL84wunEOcj7SvQCNN5WOB0a9zgOJZSK4QsJNvVJRfZWXVZ3ILS_A2dKLcUFSthDfDjtKSJBDiqWlRkNyAgSEbLRZZwRYsdUCm3jliKpWCDtg8zLvPp0aWwfPLCAdP5L8vysCyGg1Pom8-ZpH_sRcSWResuba0gk1k4RnsTQKVbRQv53GyOV9dT4T94-VMLg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/40 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl animate-reveal">
+<span class="font-label-md text-label-md text-primary tracking-[0.2em] mb-4 block uppercase">The Boutique Wedding SaaS</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-stack-md leading-tight">Your Timeless Love, <br/><span class="italic font-normal">Beautifully Shared.</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-lg">Create a sophisticated digital legacy for your special day with our curated templates and effortless management tools.</p>
+<div class="flex flex-col sm:flex-row gap-4 animate-reveal delay-1">
+<button class="champagne-gradient text-white font-label-md text-label-md px-10 py-4 rounded-full shadow-xl hover:scale-105 transition-transform">Start Creating</button>
+<button class="glass-card text-primary border border-primary/10 font-label-md text-label-md px-10 py-4 rounded-full hover:bg-white/90 transition-all">View Templates</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Showcase (Bento Grid Style) -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="features">
+<div class="text-center mb-stack-xl animate-reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-xs">Artistry meets Utility</h2>
+<div class="divider-line w-32 mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 glass-card rounded-xl p-stack-lg flex flex-col justify-between min-h-[320px] animate-reveal delay-1">
+<div>
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Elegant Templates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Our editorial-grade designs are crafted by world-class typographers to ensure your wedding story feels like a high-end publication.</p>
+</div>
+<div class="mt-8 border-t border-outline-variant/10 pt-4 flex gap-4">
+<span class="text-caption font-label-md px-3 py-1 bg-secondary-container/30 text-on-secondary-container rounded-full uppercase tracking-wider">Minimalism</span>
+<span class="text-caption font-label-md px-3 py-1 bg-secondary-container/30 text-on-secondary-container rounded-full uppercase tracking-wider">Glassmorphism</span>
+</div>
+</div>
+<div class="md:col-span-4 glass-card rounded-xl p-stack-lg animate-reveal delay-2">
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Effortless RSVPs</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Gather guest details, meal preferences, and heartfelt notes through a seamless, ethereal interface that guests will love using.</p>
+</div>
+<div class="md:col-span-4 glass-card rounded-xl p-stack-lg animate-reveal delay-1">
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">group</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Guest Management</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Assign tables, track dietary requirements, and send elegant digital reminders with just a few intuitive clicks.</p>
+</div>
+<div class="md:col-span-8 glass-card rounded-xl p-stack-lg flex flex-col md:flex-row items-center gap-stack-lg animate-reveal delay-2">
+<div class="flex-1">
+<div class="w-12 h-12 bg-primary-container/20 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">analytics</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Real-time Analytics</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Watch your guest list grow and manage your budget with elegant data visualizations that make planning feel like art.</p>
+</div>
+<div class="w-full md:w-1/3 bg-surface-container rounded-lg p-4 soft-glow">
+<div class="space-y-3">
+<div class="h-2 w-full bg-primary/20 rounded-full overflow-hidden"><div class="h-full bg-primary w-3/4"></div></div>
+<div class="h-2 w-full bg-primary/20 rounded-full overflow-hidden"><div class="h-full bg-primary w-1/2"></div></div>
+<div class="h-2 w-full bg-primary/20 rounded-full overflow-hidden"><div class="h-full bg-primary w-5/6"></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Template Preview Section -->
+<section class="bg-surface-container-low py-stack-xl" id="templates">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-stack-xl gap-stack-md">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-xs">Curation for the Discerning Couple</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Explore our gallery of luxury digital designs, each meticulously crafted to reflect your unique aesthetic.</p>
+</div>
+<a class="font-label-md text-label-md text-primary flex items-center gap-2 hover:gap-4 transition-all" href="#">View Full Gallery <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Template Card 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl mb-stack-md glass-card">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A luxury wedding website mockup on a high-resolution tablet, featuring minimalist serif typography, large-format photography of a vintage lace veil, and a champagne gold color palette with lots of white space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQnF5iqtFaXmHgeCY3iUUjx2Ab8XALlky187gyfvc9Dhk-p3nuXDQHVMSNlvqIVEQUshiz94NxUUTnDae67RpJ8P7UpK7AKdML_kE3c8TKAbNjdcH-mmImkvKoBwq8BAOPdfQJNJQ-o1DGhxTvxJCOvR0m1n8ox98WGAIzKMEF22eZ8PzI2ESlBqFE5hkpvSYyF2IU-mUgxa5aMSl-Ov3-SF4-dwEsBFa8jmnpW4VoG-NQQZxGsfjQhVXKWmOCDwGVps3ZG1VRPw"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 text-primary px-8 py-3 rounded-full font-label-md">Preview "Serenity"</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">The Serenity Suite</h4>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Minimalist • Editorial • Airy</p>
+</div>
+<!-- Template Card 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl mb-stack-md glass-card">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sophisticated wedding website preview showing a homepage with deep rose gold accents and a beautiful charcoal grey background, featuring a 'Save the Date' section with elegant cursive fonts and soft-focus flower imagery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzkIfexnCaTgsoqIhJIEtDpVhFKLEwi23wOViyZuo50hXWOl7ClktTrGjrmX-HbsndcCP39SRNTaWq2SB9w5dtBq-DCsWdEc9e9ATy0ettr42erEpqeB0oycOhizKTz_8az4J8YasGYn6IZZ_Qn6cWoRU1iJYhN6LuQqDCJCYBZniFo8fjyovz5YkOnnWiCb_9NuJ9E3dxOl2jaBDlXpYGil5SaHj0RjOrj1gEeyK-N_6zMKbH-qZ0J1Z0U-Er5WWU23DkUFjniw"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 text-primary px-8 py-3 rounded-full font-label-md">Preview "Nocturne"</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">The Nocturne Collection</h4>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Moody • Dramatic • Luxurious</p>
+</div>
+<!-- Template Card 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] overflow-hidden rounded-xl mb-stack-md glass-card">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A website mockup for a wedding invitation on a mobile phone screen, featuring an ivory background with delicate gold leaf illustrations, a simple RSVP form with soft rounded corners, and premium photography of a garden venue." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-628_PMqjQziXyGixF7DBqOXRMWm5Qshk-AVX7yk3qLUuyBTev-TbslZZRnWH-pOADlR33w9w_W5_hlaWosJpXl3wS0tAM5B92M-WhHPs_XN7oYjVNsZVzu-kvcHZTEuwXcrVKNL7ttFmq0NiQdkZZA_LPIpdFUAl61J2xrcgJAKCMqpN4cajiYgmYCtkW2GhPjXeumjEVKMarixy7ev8A2vUIKG_K-AjxIqhOwWQGiIOgC3TzgzyqUPuIOZwv3ahqr8YLqNniQ"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white/90 text-primary px-8 py-3 rounded-full font-label-md">Preview "Gilded"</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">The Gilded Garden</h4>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-widest">Romantic • Illustrative • Classic</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="pricing">
+<div class="text-center mb-stack-xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-xs">Invest in Perfection</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Plans designed to scale with your celebration, from intimate elopements to grand galas.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter items-stretch">
+<!-- Tier 1 -->
+<div class="glass-card p-stack-lg rounded-2xl flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Elegance</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-6 uppercase tracking-widest">Free for everyone</p>
+<div class="text-display-lg-mobile md:text-headline-lg text-on-surface mb-8">$0 <span class="text-body-md font-normal">/ mo</span></div>
+<ul class="space-y-4 mb-stack-xl flex-1">
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> 1 Base Template</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> RSVP Management</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> 50 Guest Limit</li>
+</ul>
+<button class="w-full border border-primary/20 py-3 rounded-full font-label-md text-primary hover:bg-primary/5 transition-all">Select Plan</button>
+</div>
+<!-- Tier 2 (Featured) -->
+<div class="glass-card p-stack-lg rounded-2xl flex flex-col relative border-primary/40 shadow-xl shadow-primary/10 scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 champagne-gradient text-white text-[10px] font-bold px-4 py-1 rounded-full uppercase tracking-widest">Most Coveted</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Heritage</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-6 uppercase tracking-widest">Our Most Popular</p>
+<div class="text-display-lg-mobile md:text-headline-lg text-on-surface mb-8">$49 <span class="text-body-md font-normal">/ mo</span></div>
+<ul class="space-y-4 mb-stack-xl flex-1">
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> All Premium Templates</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> Custom Domain Support</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> 250 Guest Limit</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> No Platform Branding</li>
+</ul>
+<button class="w-full champagne-gradient py-3 rounded-full font-label-md text-white shadow-lg">Begin Your Heritage</button>
+</div>
+<!-- Tier 3 -->
+<div class="glass-card p-stack-lg rounded-2xl flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Legacy</h3>
+<p class="font-caption text-caption text-on-surface-variant mb-6 uppercase tracking-widest">Elite Service</p>
+<div class="text-display-lg-mobile md:text-headline-lg text-on-surface mb-8">$199 <span class="text-body-md font-normal">/ mo</span></div>
+<ul class="space-y-4 mb-stack-xl flex-1">
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> Bespoke Design Service</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> Unlimited Guests</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> Concierge Planning App</li>
+<li class="flex items-center gap-3 text-body-md"><span class="material-symbols-outlined text-primary-container text-sm">check_circle</span> Dedicated Specialist</li>
+</ul>
+<button class="w-full border border-primary/20 py-3 rounded-full font-label-md text-primary hover:bg-primary/5 transition-all">Contact Sales</button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface-container py-stack-xl">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-lg">Vows of Excellence</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<div class="glass-card p-stack-md rounded-xl text-left">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6 italic">"WeddingHub transformed our planning stress into a creative journey. The guest management tool alone saved us dozens of hours."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Elena &amp; Julian</p>
+<p class="font-caption text-caption text-on-surface-variant">Lake Como, June 2024</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-stack-md rounded-xl text-left">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6 italic">"The aesthetic is unparalleled. Our website felt as high-end as our physical invitations. Highly recommend the Heritage plan."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sophia &amp; Marcus</p>
+<p class="font-caption text-caption text-on-surface-variant">New York Public Library, Sept 2024</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-stack-md rounded-xl text-left">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6 italic">"Beyond beautiful. The support team was incredible when we needed to customize our menu options for guests."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Isabella &amp; David</p>
+<p class="font-caption text-caption text-on-surface-variant">Private Estate, Oct 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-stack-xl max-w-3xl mx-auto px-margin-mobile">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface text-center mb-stack-lg">Curious Inquiries</h2>
+<div class="space-y-4">
+<div class="glass-card rounded-xl overflow-hidden">
+<button class="w-full p-6 text-left flex justify-between items-center group" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-headline-md text-body-lg text-on-surface">Can I use my own domain?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-active:rotate-180">expand_more</span>
+</button>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md hidden">
+                        Yes, Heritage and Legacy plans include full support for custom domain mapping, ensuring your brand is consistent from start to finish.
+                    </div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden">
+<button class="w-full p-6 text-left flex justify-between items-center group" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-headline-md text-body-lg text-on-surface">Is there a limit on how many photos I can upload?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-active:rotate-180">expand_more</span>
+</button>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md hidden">
+                        Free accounts have a generous 5GB limit. Paid plans feature unlimited high-resolution photo and video hosting to capture every detail.
+                    </div>
+</div>
+<div class="glass-card rounded-xl overflow-hidden">
+<button class="w-full p-6 text-left flex justify-between items-center group" onclick="this.nextElementSibling.classList.toggle('hidden')">
+<span class="font-headline-md text-body-lg text-on-surface">Can I export my guest list?</span>
+<span class="material-symbols-outlined text-primary transition-transform group-active:rotate-180">expand_more</span>
+</button>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md hidden">
+                        Absolutely. All guest data can be exported as a professional-grade CSV or PDF file for your vendors and caterers.
+                    </div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-xl px-margin-mobile mb-stack-xl">
+<div class="max-w-container-max mx-auto glass-card rounded-3xl p-stack-lg md:p-stack-xl text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-lg text-on-surface mb-stack-md">Begin Your Digital Heirloom</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-lg max-w-xl mx-auto">Join over 10,000 couples who have trusted WeddingHub to curate their most precious announcement.</p>
+<button class="champagne-gradient text-white font-label-md text-label-md px-12 py-5 rounded-full shadow-2xl hover:scale-105 transition-transform">Get Started for Free</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-bright border-t border-outline-variant/10 w-full mt-stack-xl py-stack-lg flex flex-col items-center gap-stack-md">
+<div class="max-w-container-max mx-auto px-margin-desktop w-full flex flex-col md:flex-row justify-between items-center gap-stack-lg">
+<span class="font-headline-md text-headline-md text-primary">WeddingHub</span>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity" href="#">Help Center</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity" href="#">Contact Us</a>
+</nav>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer transition-colors">brand_family</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer transition-colors">camera_enhance</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer transition-colors">share</span>
+</div>
+</div>
+<p class="font-caption text-caption text-secondary/60">© 2024 WeddingHub. A boutique experience.</p>
+</footer>
+<script>
+        // Simple entrance animation observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-reveal');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(card => {
+            // observer.observe(card); // Disabled for now to keep the code clean as requested
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

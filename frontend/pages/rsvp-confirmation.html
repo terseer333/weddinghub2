@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RSVP Confirmation | WeddingHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#efeeea",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#70585b",
+                    "inverse-primary": "#e9c349",
+                    "surface-dim": "#dbdad6",
+                    "primary-container": "#d4af37",
+                    "primary-fixed": "#ffe088",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e3e2df",
+                    "on-primary-fixed-variant": "#574500",
+                    "secondary": "#8c4b55",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "surface": "#faf9f5",
+                    "secondary-container": "#feaab6",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#fbdbde",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#1b1c1a",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#735c00",
+                    "outline": "#7f7663",
+                    "on-primary-fixed": "#241a00",
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "on-tertiary-container": "#554042",
+                    "background": "#faf9f5",
+                    "surface-container-highest": "#e3e2df",
+                    "surface-container-high": "#e9e8e4",
+                    "on-surface-variant": "#4d4635",
+                    "surface-bright": "#faf9f5",
+                    "surface-container-low": "#f4f4f0",
+                    "on-secondary-container": "#7a3c46",
+                    "outline-variant": "#d0c5af",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#554300",
+                    "tertiary-fixed-dim": "#debfc2",
+                    "on-secondary-fixed": "#3a0915",
+                    "inverse-surface": "#2f312e",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#c9acaf",
+                    "primary-fixed-dim": "#e9c349",
+                    "surface-tint": "#735c00",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-tertiary-fixed": "#281719",
+                    "on-background": "#1b1c1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "margin-mobile": "20px",
+                    "stack-xl": "64px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "8px",
+                    "gutter": "24px",
+                    "stack-xs": "4px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "caption": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "label-md": ["Montserrat"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="../assets/css/rsvp-confirmation.css"/>
+
+  </head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<!-- Top Navigation Anchor (Suppressed in transactional but here for brand continuity as a light shell) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+<div class="font-display-lg text-display-lg-mobile md:text-headline-lg text-primary tracking-tight">WeddingHub</div>
+<div class="hidden md:flex gap-stack-lg">
+<span class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">DETAILS</span>
+<span class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors cursor-pointer">REGISTRY</span>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center pt-24 pb-stack-xl px-margin-mobile relative overflow-hidden">
+<!-- Ambient Decorative Elements -->
+<div class="absolute top-20 left-0 w-96 h-96 bg-primary-fixed-dim/10 rounded-full blur-[100px] -z-10"></div>
+<div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-secondary-fixed/10 rounded-full blur-[120px] -z-10"></div>
+<!-- Success Content Canvas -->
+<div class="max-w-3xl w-full fade-in">
+<div class="glass-surface soft-glow rounded-xl p-stack-lg md:p-stack-xl flex flex-col items-center text-center">
+<!-- Stylized Icon Container -->
+<div class="relative mb-stack-lg">
+<div class="w-32 h-32 rounded-full bg-primary-container/10 flex items-center justify-center mb-stack-sm ring-1 ring-primary-container/20">
+<span class="material-symbols-outlined text-[64px] text-primary" style="font-variation-settings: 'FILL' 1;">
+                            mark_email_read
+                        </span>
+</div>
+<!-- Decorative jewelry-box border -->
+<div class="absolute inset-0 border-[0.5px] border-primary/20 rounded-full scale-110"></div>
+</div>
+<!-- Headline -->
+<h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-stack-md leading-tight">
+                    We Can't Wait to Celebrate with You!
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-stack-xl italic">
+                    "Love is patient, love is kind. Your presence at our union is the greatest gift of all."
+                </p>
+<!-- Response Summary Card -->
+<div class="w-full bg-surface-container-low/50 border border-outline-variant/20 rounded-lg p-stack-lg mb-stack-xl text-left">
+<h3 class="font-label-md text-label-md text-primary uppercase tracking-[0.2em] mb-stack-md border-b border-outline-variant/30 pb-stack-xs inline-block">
+                        Summary of Response
+                    </h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg mt-stack-md">
+<div>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-stack-xs">Guest Name</p>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Eleanor & Julian Vance</p>
+</div>
+<div>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-stack-xs">Attendance</p>
+<p class="font-body-md text-body-md font-semibold text-primary">Happily Attending</p>
+</div>
+<div>
+<p class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-stack-xs">Meal Preference</p>
+<p class="font-body-md text-body-md font-semibold text-on-surface">Wild Mushroom Risotto</p>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col md:flex-row gap-stack-md w-full md:w-auto">
+<button class="gold-gradient text-on-primary font-label-md text-label-md px-stack-xl py-4 rounded-full shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_add_on</span>
+                        ADD TO CALENDAR
+                    </button>
+<button class="border border-primary/30 text-primary font-label-md text-label-md px-stack-xl py-4 rounded-full hover:bg-primary/5 active:scale-95 transition-all flex items-center justify-center gap-2">
+                        RETURN TO WEBSITE
+                    </button>
+</div>
+<!-- Image Placeholder for Aesthetic Mood -->
+<div class="mt-stack-xl w-full h-48 rounded-lg overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity duration-700" data-alt="A luxurious, high-end editorial shot of a cream-colored wedding envelope resting on a marble table. Beside it lies a delicate sprig of dried baby's breath and a vintage gold wax seal stamp. The lighting is soft and golden, creating long, elegant shadows. The overall aesthetic is minimalist, ethereal, and romantic, perfectly capturing the Aura and Heirloom theme with a palette of ivory, gold, and soft sepia tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDn8WhqrxA0w3jxbVPbxj7M_9-9IkEBTEd7rCVZUgJXf9n_m2ZeNdsw6Qvk7gakFy3WbLiRcxptkO6IEaS2A9ZjgTZscNmEXk0pAk_X0h2Ajg3SuW5azDUbOhzy6RG-5uBSOXGGpbnkMuaBCVYZVGUqwcHCHf7bXbwgYgTVrKIZMoGu1_S2ryse49vLU18DmKqmQ7Ah_urE9hoXYWbTikA0vI6tFxxM85DVl2otH4hNuXBJbyMjg4MhcGiiMiDYc3ChhxyFC_kfA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-outline-variant/10 bg-surface-bright py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col items-center gap-stack-md">
+<div class="font-headline-md text-headline-md text-primary">WeddingHub</div>
+<div class="flex gap-stack-lg">
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80" href="#">Contact Support</a>
+</div>
+<p class="font-caption text-caption text-secondary/60">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for celebratory confetti
+        function createConfetti() {
+            const colors = ['#d4af37', '#735c00', '#feaab6', '#faf9f5'];
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                confetti.style.opacity = Math.random();
+                confetti.style.width = (Math.random() * 10 + 5) + 'px';
+                confetti.style.height = confetti.style.width;
+                document.body.appendChild(confetti);
+                
+                setTimeout(() => {
+                    confetti.remove();
+                }, 5000);
+            }
+        }
+
+        // Trigger on load
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(createConfetti, 500);
+        });
+
+        // Hover effect on buttons
+        const buttons = document.querySelectorAll('button');
+        buttons.forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                // Subtle haptic-like animation could go here
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

@@ -1,0 +1,28 @@
+/* Extracted from wedding-analytics.html */
+
+.glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .soft-glow-gold {
+            box-shadow: 0 10px 30px -10px rgba(115, 92, 0, 0.12);
+        }
+        .soft-glow-rose {
+            box-shadow: 0 10px 30px -10px rgba(140, 75, 85, 0.12);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fade-edge-divider {
+            height: 0.5px;
+            background: linear-gradient(90deg, transparent, #d0c5af, transparent);
+        }
+        body {
+            background-color: #faf9f5;
+            color: #1b1c1a;
+        }
+
+body {
+      min-height: max(884px, 100dvh);
+    }

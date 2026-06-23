@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WeddingHub | User Settings</title>
+<!-- Google Fonts: Playfair Display & Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#debfc2",
+                    "tertiary-container": "#c9acaf",
+                    "on-background": "#1b1c1a",
+                    "inverse-surface": "#2f312e",
+                    "on-primary-fixed": "#241a00",
+                    "surface-tint": "#735c00",
+                    "secondary": "#8c4b55",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-secondary-container": "#7a3c46",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed-variant": "#574500",
+                    "surface-variant": "#e3e2df",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf9f5",
+                    "on-secondary-fixed": "#3a0915",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#feaab6",
+                    "on-tertiary-container": "#554042",
+                    "on-primary-container": "#554300",
+                    "surface-dim": "#dbdad6",
+                    "primary-fixed-dim": "#e9c349",
+                    "outline": "#7f7663",
+                    "on-surface-variant": "#4d4635",
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "background": "#faf9f5",
+                    "surface-container-high": "#e9e8e4",
+                    "on-surface": "#1b1c1a",
+                    "on-tertiary-fixed": "#281719",
+                    "primary-container": "#d4af37",
+                    "tertiary-fixed": "#fbdbde",
+                    "on-secondary": "#ffffff",
+                    "primary": "#735c00",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "surface-container-low": "#f4f4f0",
+                    "primary-fixed": "#ffe088",
+                    "inverse-on-surface": "#f2f1ed",
+                    "surface": "#faf9f5",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#e9c349",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e3e2df",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "tertiary": "#70585b",
+                    "outline-variant": "#d0c5af"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-sm": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-xs": "4px",
+                    "stack-lg": "32px",
+                    "margin-mobile": "20px",
+                    "stack-xl": "64px",
+                    "stack-md": "16px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "caption": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="../assets/css/user-settings-profile.css"/>
+
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10">
+<div class="max-w-container-max mx-auto flex items-center justify-between px-margin-mobile md:px-margin-desktop h-20">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="menu">menu</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary tracking-tight">WeddingHub</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Dashboard</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Guest List</a>
+<a class="text-primary font-bold" href="#">Settings</a>
+</nav>
+<div class="w-10 h-10 rounded-full overflow-hidden border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="A high-end editorial portrait of a sophisticated couple in black-tie attire, laughing softly in a sun-drenched ivory studio. The lighting is ethereal and high-key, emphasizing a luxury wedding aesthetic with warm champagne undertones and a soft-focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBydxUP7If2SvSvk6nEbcyYo6DeD9GZnq89-8cNsue50RAs0RdiS2Jgs-oxGKbAubQOMt8r4aSHnV_1Rzqo_u5KUTnOdSoA-RSkjQbhiIRyAA0FgyoqaEN15yTpSrJmdexturAr9Frxn1AOfIFWxxUM8OW5zSysp09bFokjNWLBlKExGFH0Q1GMb0RDyEgURizVsXKpve42GkPnQBv_09ywLOzfC2UE6eC21LBZs-9GWubkxaqyCw8cRKlycOZrXOBwkBeA_CJCUA"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Side Navigation Drawer (Desktop) -->
+<aside class="fixed left-0 top-20 h-[calc(100vh-80px)] w-64 bg-surface-container-lowest/90 backdrop-blur-xl border-r border-outline-variant/20 hidden lg:flex flex-col py-stack-lg z-40">
+<div class="px-6 mb-stack-lg">
+<h2 class="font-label-md text-label-md text-primary tracking-widest uppercase opacity-60">Management</h2>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 mx-2 px-4 py-3 text-on-surface-variant hover:bg-surface-container transition-all rounded-lg font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-4 mx-2 px-4 py-3 text-on-surface-variant hover:bg-surface-container transition-all rounded-lg font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span>Templates</span>
+</a>
+<a class="flex items-center gap-4 mx-2 px-4 py-3 text-on-surface-variant hover:bg-surface-container transition-all rounded-lg font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Guest List</span>
+</a>
+<a class="flex items-center gap-4 mx-2 px-4 py-3 bg-secondary-container text-on-secondary-container font-semibold rounded-lg mx-2 px-4 py-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:pl-64 pt-24 pb-stack-xl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-4xl mx-auto space-y-stack-xl">
+<!-- Profile Header -->
+<section class="glass-panel p-stack-lg rounded-xl soft-glow-shadow flex flex-col md:flex-row items-center gap-stack-lg animate-in fade-in slide-in-from-bottom-4 duration-700">
+<div class="relative">
+<div class="w-32 h-32 rounded-full overflow-hidden border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="Close up of a luxury wedding avatar featuring a stylish young couple, Sarah and James, dressed in elegant modern wedding attire. The photo has a soft, glowing light effect with a warm ivory and gold palette, reflecting an ethereal and premium brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2PogfV0g6Isg0Q5TnSBbfRUG5u0_6a4jRIl9laXAwOfVZ4XUntAyl09ZyBNYZW00lJExsJxr_VMwhOKdtrjKZ8-1syhNKzWiumyi71V2KY_hmi9M5fu1P090HjvGzYVNsSTab5yn6dTlRUPcwcThjcjisY9IUxluAHhqM68ursN85ydSCkl-mCGP0Y4loQtAQr-O7quPgCTCF0YeoxxCxouqg-h8NjyZOj5LZZ8E7Ki1yX5HVfQpq95V3DV9cCjXUVoSgNAew7A"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary text-white p-1 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-[18px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="text-center md:text-left flex-1">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Sarah &amp; James</h2>
+<p class="font-body-md text-on-surface-variant mb-4">May 24, 2025 • Lake Como, Italy</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-2">
+<span class="bg-secondary-container/30 text-on-secondary-container px-3 py-1 rounded-full text-caption font-label-md border border-secondary/10 uppercase tracking-wider">Verified Couple</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-caption font-label-md border border-primary/10 uppercase tracking-wider">Heritage Plan</span>
+</div>
+</div>
+<button class="px-6 py-2 border border-outline-variant text-on-surface hover:bg-surface-container rounded-lg transition-all font-label-md text-label-md">Edit Profile</button>
+</section>
+<!-- Navigation Tabs (Mobile-friendly) -->
+<div class="flex gap-stack-md overflow-x-auto pb-2 no-scrollbar border-b border-outline-variant/20">
+<button class="whitespace-nowrap pb-4 border-b-2 border-primary text-primary font-semibold font-label-md text-label-md">Personal Information</button>
+<button class="whitespace-nowrap pb-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md">Wedding Details</button>
+<button class="whitespace-nowrap pb-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md">Notifications</button>
+<button class="whitespace-nowrap pb-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md">Security</button>
+<button class="whitespace-nowrap pb-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md">Subscription</button>
+</div>
+<!-- Content Grid: Asymmetric Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-stack-lg">
+<!-- Left Column: Primary Forms -->
+<div class="lg:col-span-8 space-y-stack-lg">
+<!-- Personal Information -->
+<section class="glass-panel p-stack-lg rounded-xl soft-glow-shadow">
+<div class="flex items-center gap-3 mb-stack-lg">
+<span class="material-symbols-outlined text-primary" data-icon="person_outline">person_outline</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Personal Information</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<div class="space-y-1">
+<label class="text-caption font-label-md text-outline tracking-wider uppercase">Primary Name</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary outline-none py-2 px-0 transition-all font-body-md" type="text" value="Sarah Jenkins"/>
+</div>
+<div class="space-y-1">
+<label class="text-caption font-label-md text-outline tracking-wider uppercase">Secondary Name</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary outline-none py-2 px-0 transition-all font-body-md" type="text" value="James Montgomery"/>
+</div>
+<div class="space-y-1 md:col-span-2">
+<label class="text-caption font-label-md text-outline tracking-wider uppercase">Email Address</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary outline-none py-2 px-0 transition-all font-body-md" type="email" value="sarahandjames@forever.com"/>
+</div>
+<div class="space-y-1">
+<label class="text-caption font-label-md text-outline tracking-wider uppercase">Wedding Role</label>
+<select class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary outline-none py-2 px-0 appearance-none font-body-md">
+<option>Bride &amp; Groom</option>
+<option>Planning Couple</option>
+<option>Event Organizer</option>
+</select>
+</div>
+</div>
+<div class="mt-stack-lg flex justify-end">
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-label-md text-label-md shadow-md active:scale-95 transition-transform">Save Changes</button>
+</div>
+</section>
+<!-- Notifications -->
+<section class="glass-panel p-stack-lg rounded-xl soft-glow-shadow">
+<div class="flex items-center gap-3 mb-stack-lg">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Notification Settings</h3>
+</div>
+<div class="space-y-stack-md">
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<div>
+<p class="font-body-md text-on-surface font-semibold">RSVP Alerts</p>
+<p class="text-caption text-on-surface-variant">Get notified instantly when a guest confirms attendance.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer custom-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer toggle-bg transition-colors"></div>
+<div class="absolute left-1 top-1 bg-outline-variant w-4 h-4 rounded-full transition-transform toggle-dot"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/10">
+<div>
+<p class="font-body-md text-on-surface font-semibold">Guest Questions</p>
+<p class="text-caption text-on-surface-variant">Receive messages regarding dietary needs or logistics.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer custom-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer toggle-bg transition-colors"></div>
+<div class="absolute left-1 top-1 bg-outline-variant w-4 h-4 rounded-full transition-transform toggle-dot"></div>
+</label>
+</div>
+<div class="flex items-center justify-between py-2">
+<div>
+<p class="font-body-md text-on-surface font-semibold">Platform Updates</p>
+<p class="text-caption text-on-surface-variant">Stay informed about new heirloom templates and features.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer custom-toggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest rounded-full peer toggle-bg transition-colors"></div>
+<div class="absolute left-1 top-1 bg-outline-variant w-4 h-4 rounded-full transition-transform toggle-dot"></div>
+</label>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Security & Subscription -->
+<div class="lg:col-span-4 space-y-stack-lg">
+<!-- Subscription -->
+<section class="glass-panel p-stack-lg rounded-xl soft-glow-shadow bg-gradient-to-br from-surface to-primary-container/10">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-primary" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Heritage Plan</h3>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Your luxury suite is active until <span class="font-semibold text-primary">May 2026</span>.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-caption font-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[16px]" data-icon="check_circle">check_circle</span>
+                                Unlimited Guests
+                            </li>
+<li class="flex items-center gap-2 text-caption font-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[16px]" data-icon="check_circle">check_circle</span>
+                                4K Video Invitations
+                            </li>
+<li class="flex items-center gap-2 text-caption font-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[16px]" data-icon="check_circle">check_circle</span>
+                                Personal Concierge
+                            </li>
+</ul>
+<button class="w-full bg-white text-primary border border-primary/20 py-3 rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all shadow-sm">Manage Billing</button>
+</section>
+<!-- Security -->
+<section class="glass-panel p-stack-lg rounded-xl soft-glow-shadow">
+<div class="flex items-center gap-3 mb-stack-lg">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Security</h3>
+</div>
+<div class="space-y-4">
+<button class="w-full flex items-center justify-between p-3 rounded-lg border border-outline-variant/30 hover:bg-surface-container transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="lock">lock</span>
+<span class="text-label-md font-label-md">Change Password</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-3 rounded-lg border border-outline-variant/30 hover:bg-surface-container transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="phonelink_setup">phonelink_setup</span>
+<span class="text-label-md font-label-md">Two-Factor Auth</span>
+</div>
+<span class="bg-secondary/10 text-secondary px-2 py-0.5 rounded text-[10px] font-bold uppercase">Off</span>
+</button>
+</div>
+</section>
+<!-- Logout Button -->
+<button class="w-full flex items-center justify-center gap-3 py-4 text-error font-semibold hover:bg-error/5 rounded-xl transition-all border border-error/10">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout of WeddingHub</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl border-t border-outline-variant/10 bg-surface-bright">
+<div class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col items-center gap-stack-md text-center">
+<h2 class="font-headline-md text-headline-md text-primary">WeddingHub</h2>
+<div class="flex flex-wrap justify-center gap-stack-md text-on-surface-variant font-caption text-caption uppercase tracking-widest">
+<a class="hover:text-secondary transition-opacity" href="#">Privacy Policy</a>
+<span class="opacity-30">|</span>
+<a class="hover:text-secondary transition-opacity" href="#">Terms of Service</a>
+<span class="opacity-30">|</span>
+<a class="hover:text-secondary transition-opacity" href="#">Help Center</a>
+<span class="opacity-30">|</span>
+<a class="hover:text-secondary transition-opacity" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-caption text-on-surface-variant/60 mt-4">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+        document.querySelectorAll('input, select').forEach(element => {
+            element.addEventListener('focus', () => {
+                element.parentElement.querySelector('label').classList.replace('text-outline', 'text-primary');
+            });
+            element.addEventListener('blur', () => {
+                element.parentElement.querySelector('label').classList.replace('text-primary', 'text-outline');
+            });
+        });
+
+        // Simple tab switching logic for demo
+        document.querySelectorAll('nav button, div.flex.gap-stack-md button').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const parent = btn.parentElement;
+                parent.querySelectorAll('button').forEach(b => {
+                    b.classList.remove('border-primary', 'text-primary', 'font-semibold');
+                    b.classList.add('border-transparent', 'text-on-surface-variant');
+                });
+                btn.classList.add('border-primary', 'text-primary', 'font-semibold');
+                btn.classList.remove('border-transparent', 'text-on-surface-variant');
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

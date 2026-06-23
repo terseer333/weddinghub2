@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Guest Management | WeddingHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../assets/css/guest-list-manager.css"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#4d4635",
+                    "outline": "#7f7663",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#faf9f5",
+                    "surface-container-highest": "#e3e2df",
+                    "inverse-surface": "#2f312e",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "surface-container-high": "#e9e8e4",
+                    "on-tertiary-container": "#554042",
+                    "tertiary-fixed-dim": "#debfc2",
+                    "surface": "#faf9f5",
+                    "tertiary": "#70585b",
+                    "tertiary-fixed": "#fbdbde",
+                    "on-surface": "#1b1c1a",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d0c5af",
+                    "surface-dim": "#dbdad6",
+                    "on-secondary-fixed": "#3a0915",
+                    "primary-fixed": "#ffe088",
+                    "on-secondary-container": "#7a3c46",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed": "#241a00",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-background": "#1b1c1a",
+                    "surface-tint": "#735c00",
+                    "inverse-primary": "#e9c349",
+                    "primary-fixed-dim": "#e9c349",
+                    "primary": "#735c00",
+                    "surface-container-low": "#f4f4f0",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#281719",
+                    "secondary": "#8c4b55",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e3e2df",
+                    "on-primary-fixed-variant": "#574500",
+                    "background": "#faf9f5",
+                    "primary-container": "#d4af37",
+                    "secondary-container": "#feaab6",
+                    "on-primary-container": "#554300",
+                    "tertiary-container": "#c9acaf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-xl": "64px",
+                    "stack-sm": "8px",
+                    "stack-xs": "4px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Montserrat"],
+                    "caption": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+
+  </head>
+<body class="bg-surface font-body-md text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Management Sidebar -->
+<aside class="fixed left-0 top-0 h-full w-64 rounded-r-xl bg-surface-container-lowest/90 dark:bg-surface-container-high/90 backdrop-blur-xl border-r border-outline-variant/20 shadow-xl shadow-secondary/5 flex flex-col py-stack-lg z-50 hidden md:flex">
+<div class="px-6 mb-stack-lg">
+<h2 class="font-display-lg text-headline-md text-primary tracking-tight">WeddingHub</h2>
+<p class="font-label-md text-caption text-on-surface-variant/60 mt-1 uppercase tracking-widest">Management</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 transition-all duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 transition-all duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">auto_awesome</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+<!-- Active Tab: Guest List -->
+<a class="bg-secondary-container dark:bg-secondary-fixed-dim text-on-secondary-container dark:text-on-secondary-fixed font-semibold rounded-lg mx-2 px-4 py-3 flex items-center gap-3 shadow-sm transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-label-md text-label-md">Guest List</span>
+</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 transition-all duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">mail</span>
+<span class="font-label-md text-label-md">Invitations</span>
+</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 transition-all duration-200 ease-in-out group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<div class="p-4 glass-card rounded-xl flex items-center gap-3 border border-outline-variant/30">
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img class="h-full w-full object-cover" data-alt="A professional headshot of a stylish wedding planner with soft studio lighting, smiling warmly against a blurred ivory background. The person has an elegant, approachable demeanor, perfectly fitting the high-end boutique branding of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeClUB0V1KuzIDDN8ZB62XOvaEIL4kOnkMfpKM5FHnixbbjhb6RnbQrM-Iaj0NfPYWhxD8uOROcRZ94udhzZlPBiJT3F0rdr3mcz2a5DQgylLhHIdlS0dI0vuAsrphayQ3qSkv46npx3TdNU6m4ajZA2BMUQ2Eeug2iiBpiKIo_nCAnlp02KzolZ-8cG1YZFTyKqaNmqp6yXpbMbzSU0xJ-5wwdxaGTlzrgUbANkvIszVwJMjdk5MeaJV7PUIBwThCJhoGicun6Q"/>
+</div>
+<div class="overflow-hidden">
+<p class="text-label-md font-label-md truncate">Sophia Laurent</p>
+<p class="text-caption truncate text-on-surface-variant">Lead Planner</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Top AppBar (Mobile/Content Header) -->
+<header class="fixed top-0 w-full z-40 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-20 md:pl-72">
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md dark:text-inverse-on-surface hidden md:block">Guest List Management</h1>
+<h1 class="font-headline-md text-headline-md dark:text-inverse-on-surface md:hidden">Guests</h1>
+</div>
+<div class="flex items-center gap-stack-md">
+<button class="flex items-center gap-2 px-4 py-2 rounded-full border border-secondary text-secondary font-label-md text-label-md hover:bg-secondary/5 transition-colors">
+<span class="material-symbols-outlined text-sm">upload</span>
+<span class="hidden sm:inline">Import</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-gradient-to-b from-primary-container to-primary text-on-primary-container font-label-md text-label-md soft-glow-gold active:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm">add</span>
+<span class="hidden sm:inline">Add Guest</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="pt-24 pb-stack-xl px-margin-mobile md:pl-72 md:pr-margin-desktop min-h-screen">
+<!-- Stats Summary Section (Asymmetric Bento) -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-stack-lg animate-fade-in">
+<div class="md:col-span-1 glass-card p-6 rounded-2xl border-l-4 border-l-primary flex flex-col justify-center">
+<span class="text-caption font-label-md text-on-surface-variant uppercase tracking-widest mb-1">Total Guests</span>
+<div class="flex items-baseline gap-2">
+<span class="text-display-lg-mobile md:text-headline-lg font-display-lg text-primary">184</span>
+<span class="text-caption text-outline font-label-md">of 200 cap</span>
+</div>
+</div>
+<div class="md:col-span-1 glass-card p-6 rounded-2xl border-l-4 border-l-[#82A67D] flex flex-col justify-center"> <!-- Sage Green -->
+<span class="text-caption font-label-md text-on-surface-variant uppercase tracking-widest mb-1">Attending</span>
+<span class="text-display-lg-mobile md:text-headline-lg font-display-lg text-secondary">126</span>
+<div class="w-full bg-surface-container-highest rounded-full h-1 mt-2">
+<div class="bg-secondary h-1 rounded-full" style="width: 68%"></div>
+</div>
+</div>
+<div class="md:col-span-1 glass-card p-6 rounded-2xl border-l-4 border-l-secondary-container flex flex-col justify-center">
+<span class="text-caption font-label-md text-on-surface-variant uppercase tracking-widest mb-1">Pending</span>
+<span class="text-display-lg-mobile md:text-headline-lg font-display-lg text-on-surface">42</span>
+</div>
+<div class="md:col-span-1 glass-card p-6 rounded-2xl border-l-4 border-l-error flex flex-col justify-center">
+<span class="text-caption font-label-md text-on-surface-variant uppercase tracking-widest mb-1">Declined</span>
+<span class="text-display-lg-mobile md:text-headline-lg font-display-lg text-error">16</span>
+</div>
+</section>
+<!-- Search and Filters -->
+<section class="glass-card p-4 rounded-2xl mb-stack-md flex flex-col lg:flex-row gap-4 items-center animate-fade-in" style="animation-delay: 0.1s">
+<div class="relative w-full lg:flex-1">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-lowest border-none rounded-xl focus:ring-1 focus:ring-primary-container text-body-md font-body-md placeholder:text-outline/50" placeholder="Search guests by name or email..." type="text"/>
+</div>
+<div class="flex items-center gap-2 w-full lg:w-auto overflow-x-auto pb-2 lg:pb-0 custom-scrollbar">
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/30 whitespace-nowrap">
+<span class="text-caption font-label-md mr-2">Group:</span>
+<select class="bg-transparent border-none p-0 text-label-md font-label-md text-primary focus:ring-0 cursor-pointer">
+<option>All Groups</option>
+<option>Family</option>
+<option>Friends</option>
+<option>Colleagues</option>
+</select>
+</div>
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full border border-outline-variant/30 whitespace-nowrap">
+<span class="text-caption font-label-md mr-2">Status:</span>
+<select class="bg-transparent border-none p-0 text-label-md font-label-md text-primary focus:ring-0 cursor-pointer">
+<option>All Status</option>
+<option>Attending</option>
+<option>Pending</option>
+<option>Declined</option>
+</select>
+</div>
+<button class="p-2 text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</section>
+<!-- Guest List Table Container -->
+<section class="glass-card rounded-2xl overflow-hidden animate-fade-in" style="animation-delay: 0.2s">
+<!-- Group Tabs -->
+<div class="flex border-b border-outline-variant/20 px-6">
+<button class="px-6 py-4 border-b-2 border-primary text-primary font-label-md text-label-md">All Guests</button>
+<button class="px-6 py-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors">Bride's Family</button>
+<button class="px-6 py-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors">Groom's Family</button>
+<button class="px-6 py-4 border-b-2 border-transparent text-on-surface-variant hover:text-primary font-label-md text-label-md transition-colors">Mutual Friends</button>
+</div>
+<div class="overflow-x-auto custom-scrollbar">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-6 py-4 text-left text-caption font-label-md text-on-surface-variant uppercase tracking-widest">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+</th>
+<th class="px-6 py-4 text-left text-caption font-label-md text-on-surface-variant uppercase tracking-widest">Guest Name</th>
+<th class="px-6 py-4 text-left text-caption font-label-md text-on-surface-variant uppercase tracking-widest">Group</th>
+<th class="px-6 py-4 text-left text-caption font-label-md text-on-surface-variant uppercase tracking-widest">RSVP Status</th>
+<th class="px-6 py-4 text-left text-caption font-label-md text-on-surface-variant uppercase tracking-widest">Meal Choice</th>
+<th class="px-6 py-4 text-right text-caption font-label-md text-on-surface-variant uppercase tracking-widest">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Row 1 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-6 py-5">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary text-sm font-bold">EM</div>
+<div>
+<p class="text-body-md font-semibold">Eleanor Mitchell</p>
+<p class="text-caption text-outline">eleanor.m@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-caption font-label-md">Family</span>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E8F3E8] text-[#3D663D] text-caption font-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-[#82A67D]"></span>
+                                    Attending
+                                </span>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-on-surface-variant">Salmon Fillet</p>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-2 text-outline hover:text-error transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">delete</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-6 py-5">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-primary-container/30 flex items-center justify-center text-primary text-sm font-bold">JD</div>
+<div>
+<p class="text-body-md font-semibold">Julian de Silva</p>
+<p class="text-caption text-outline">j.desilva@tech.co</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-caption font-label-md">Friends</span>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFF4F6] text-[#8C4B55] text-caption font-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                                    Pending
+                                </span>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-outline italic">Selection needed</p>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-2 text-outline hover:text-error transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">delete</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-6 py-5">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-outline-variant/30 flex items-center justify-center text-outline text-sm font-bold">MK</div>
+<div>
+<p class="text-body-md font-semibold">Marcus Knight</p>
+<p class="text-caption text-outline">m.knight@agency.org</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-caption font-label-md">Colleagues</span>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container/20 text-error text-caption font-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                                    Declined
+                                </span>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-on-surface-variant">—</p>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-2 text-outline hover:text-error transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">delete</span>
+</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-primary-container/5 transition-colors group">
+<td class="px-6 py-5">
+<input class="rounded text-primary focus:ring-primary" type="checkbox"/>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="h-9 w-9 rounded-full bg-[#E8F3E8] flex items-center justify-center text-[#3D663D] text-sm font-bold">SC</div>
+<div>
+<p class="text-body-md font-semibold">Sarah Chen</p>
+<p class="text-caption text-outline">s.chen@design.io</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-caption font-label-md">Friends</span>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#E8F3E8] text-[#3D663D] text-caption font-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-[#82A67D]"></span>
+                                    Attending
+                                </span>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-on-surface-variant">Wild Mushroom Risotto</p>
+</td>
+<td class="px-6 py-5 text-right">
+<button class="p-2 text-outline hover:text-primary transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+<button class="p-2 text-outline hover:text-error transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-lg">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-6 py-4 border-t border-outline-variant/20 flex items-center justify-between">
+<p class="text-caption text-on-surface-variant">Showing <span class="font-bold">1-10</span> of <span class="font-bold">184</span> guests</p>
+<div class="flex items-center gap-2">
+<button class="h-8 w-8 rounded flex items-center justify-center border border-outline-variant/30 text-outline hover:bg-surface-container transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="h-8 w-8 rounded flex items-center justify-center bg-primary text-white text-caption font-label-md">1</button>
+<button class="h-8 w-8 rounded flex items-center justify-center border border-outline-variant/30 text-outline hover:bg-surface-container transition-colors text-caption font-label-md">2</button>
+<button class="h-8 w-8 rounded flex items-center justify-center border border-outline-variant/30 text-outline hover:bg-surface-container transition-colors text-caption font-label-md">3</button>
+<button class="h-8 w-8 rounded flex items-center justify-center border border-outline-variant/30 text-outline hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Secondary Actions Section -->
+<section class="mt-stack-lg grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">download</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Export Data</h3>
+<p class="text-body-md text-on-surface-variant mb-6 max-w-sm">Download your guest list as a professional CSV or PDF formatted for caterers and stationery printers.</p>
+<button class="px-8 py-3 rounded-full border border-primary text-primary font-label-md text-label-md hover:bg-primary/5 transition-all">Download CSV</button>
+</div>
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary-container/10 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-secondary text-3xl">mark_as_unread</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-secondary mb-2">RSVP Reminders</h3>
+<p class="text-body-md text-on-surface-variant mb-6 max-w-sm">There are <span class="font-bold">42 guests</span> who haven't responded. Send a gentle reminder via email or SMS.</p>
+<button class="px-8 py-3 rounded-full bg-secondary text-white font-label-md text-label-md hover:bg-secondary/90 shadow-lg shadow-secondary/20 transition-all">Send Reminders</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl border-t border-outline-variant/10 flex flex-col items-center gap-stack-md py-stack-lg text-center">
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">WeddingHub</h2>
+<nav class="flex flex-wrap justify-center gap-gutter">
+<a class="text-on-surface-variant hover:text-secondary transition-opacity font-caption text-caption" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity font-caption text-caption" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity font-caption text-caption" href="#">Help Center</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity font-caption text-caption" href="#">Contact Us</a>
+</nav>
+<p class="text-on-surface-variant font-caption text-caption opacity-60">© 2024 WeddingHub. A boutique experience.</p>
+</footer>
+</main>
+<!-- Navigation Shell Mobile -->
+<div class="fixed bottom-0 left-0 w-full bg-surface/90 backdrop-blur-lg border-t border-outline-variant/20 md:hidden z-50 px-margin-mobile py-2 flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-label-md">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="text-[10px] font-label-md">Guests</span>
+</a>
+<div class="relative -top-6">
+<button class="h-14 w-14 rounded-full bg-primary text-white shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-label-md">Invitations</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-label-md">Settings</span>
+</a>
+</div>
+<!-- Micro-interaction Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Placeholder for filter logic or row highlighting
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach(row => {
+                row.addEventListener('click', (e) => {
+                    // Check if the click was on the checkbox or action buttons
+                    if (e.target.type !== 'checkbox' && !e.target.closest('button')) {
+                        const checkbox = row.querySelector('input[type="checkbox"]');
+                        checkbox.checked = !checkbox.checked;
+                        row.classList.toggle('bg-primary-container/10', checkbox.checked);
+                    }
+                });
+            });
+
+            // Tab switching logic (simple visual)
+            const tabs = document.querySelectorAll('button[border-b-2]');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    tabs.forEach(t => {
+                        t.classList.remove('border-primary', 'text-primary');
+                        t.classList.add('border-transparent', 'text-on-surface-variant');
+                    });
+                    tab.classList.add('border-primary', 'text-primary');
+                    tab.classList.remove('border-transparent', 'text-on-surface-variant');
+                });
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

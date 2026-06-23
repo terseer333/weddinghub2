@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WeddingHub | User Dashboard</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#4d4635",
+                    "outline": "#7f7663",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#faf9f5",
+                    "surface-container-highest": "#e3e2df",
+                    "inverse-surface": "#2f312e",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "surface-container-high": "#e9e8e4",
+                    "on-tertiary-container": "#554042",
+                    "tertiary-fixed-dim": "#debfc2",
+                    "surface": "#faf9f5",
+                    "tertiary": "#70585b",
+                    "tertiary-fixed": "#fbdbde",
+                    "on-surface": "#1b1c1a",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d0c5af",
+                    "surface-dim": "#dbdad6",
+                    "on-secondary-fixed": "#3a0915",
+                    "primary-fixed": "#ffe088",
+                    "on-secondary-container": "#7a3c46",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed": "#241a00",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-background": "#1b1c1a",
+                    "surface-tint": "#735c00",
+                    "inverse-primary": "#e9c349",
+                    "primary-fixed-dim": "#e9c349",
+                    "primary": "#735c00",
+                    "surface-container-low": "#f4f4f0",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#281719",
+                    "secondary": "#8c4b55",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e3e2df",
+                    "on-primary-fixed-variant": "#574500",
+                    "background": "#faf9f5",
+                    "primary-container": "#d4af37",
+                    "secondary-container": "#feaab6",
+                    "on-primary-container": "#554300",
+                    "tertiary-container": "#c9acaf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "stack-xl": "64px",
+                    "stack-sm": "8px",
+                    "stack-xs": "4px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "label-md": ["Montserrat"],
+                    "caption": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="../assets/css/dashboard.css"/>
+
+  </head>
+<body class="bg-surface selection:bg-secondary-container selection:text-on-secondary-container overflow-x-hidden">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-full w-64 rounded-r-xl bg-surface-container-lowest/90 backdrop-blur-xl border-r border-outline-variant/20 shadow-xl shadow-secondary/5 z-50 hidden md:flex flex-col py-stack-lg">
+<div class="px-6 mb-stack-lg">
+<h1 class="font-display-lg text-headline-md text-primary tracking-tight">WeddingHub</h1>
+</div>
+<nav class="flex-1 space-y-1 overflow-y-auto">
+<div class="px-6 mb-stack-sm">
+<span class="font-label-md text-caption uppercase text-on-surface-variant/60 tracking-widest">Management</span>
+</div>
+<!-- Dashboard (Active) -->
+<a class="bg-secondary-container text-on-secondary-container font-semibold rounded-lg mx-2 px-4 py-3 flex items-center gap-3 nav-item-transition group" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 nav-item-transition group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary">auto_awesome</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 nav-item-transition group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary">group</span>
+<span class="font-label-md text-label-md">Guest List</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 nav-item-transition group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary">mail</span>
+<span class="font-label-md text-label-md">Invitations</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-container mx-2 px-4 py-3 rounded-lg flex items-center gap-3 nav-item-transition group" href="#">
+<span class="material-symbols-outlined text-[20px] group-hover:text-primary">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-6 py-stack-md border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 border border-primary/20 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a elegant young couple, Sarah and James, smiling warmly at the camera. The lighting is soft and golden, characteristic of a high-end bridal magazine editorial. The background is a blurred ivory study with floral accents, maintaining a sophisticated and romantic atmosphere in line with the luxury wedding dashboard aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADVVq21Msywcn8Hk7gBJGj3U-RPNfsB-PplB2gaVDUs4FtVidwgKxPY0cxzUG9IaZgl8T0jk9gGVdkFkGqoW1-GhUX4tufqMDDmPUNHnopUEARu3rZVGLhl0c9mVCpNcN5nrzaCUU0Jfez-8QsIofbt3Bk4GOFjBl84RgnSz7FAphVkMuqRj65VOlYIzICPoaeVAHECRAN6wrWFnoNFNwSeI3TJZXTVcaJE2eYK5j7qicZ5-F-bCQx6o9vcLIaLqAIKG7e0BPXrg"/>
+</div>
+<div class="flex flex-col">
+<span class="text-on-surface font-semibold text-caption">Sarah &amp; James</span>
+<span class="text-on-surface-variant text-[10px]">Nov 24, 2024</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:pl-64 min-h-screen">
+<!-- Top App Bar (Mobile View & Profile) -->
+<header class="fixed top-0 right-0 left-0 md:left-64 bg-surface/80 backdrop-blur-md h-20 flex items-center justify-between px-margin-mobile md:px-margin-desktop z-40 border-b border-outline-variant/30 shadow-sm shadow-primary/10">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary active:scale-95 transition-transform">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h2 class="font-headline-md text-headline-md text-on-surface hidden md:block">Dashboard</h2>
+</div>
+<div class="flex items-center gap-stack-lg">
+<div class="hidden sm:flex gap-stack-md">
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+<div class="w-10 h-10 rounded-full ring-2 ring-primary-container ring-offset-2 overflow-hidden cursor-pointer active:scale-90 transition-transform">
+<img class="w-full h-full object-cover" data-alt="A small circular avatar image of a cheerful bride-to-be, Sarah, with elegant hair and a soft pink dress. The lighting is bright and ethereal, set against a clean studio background that matches the champagne and ivory tones of the wedding dashboard interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4JUDAS9vROMpP94Pf8p23_pYpiL51lUc0IKWzZa37BsgubpXf363XNWyMJSEU_4JBM83w84vJGXIwCX-GjVH88e8DPKjixGK66MLft99SMocs40s_fiTUHBhZJuqutMpjcE5FdbFhg_qA7HMsO5wRjHJGcb8KTSgv_FKADal68AEyJybzz6PSrB-WPRAWPqWHcpEPgwfqh7ufj7ItwmcSlrCwIKA-eem7OGdEr9t40NmtQIMD170_3571e2Q_Af17GOK08-bcGA"/>
+</div>
+</div>
+</header>
+<!-- Content Area -->
+<div class="pt-24 pb-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Welcome Section -->
+<section class="mb-stack-lg">
+<h3 class="font-display-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">Welcome back, Sarah &amp; James</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant/80">Every detail of your big day is coming together beautifully.</p>
+</section>
+<!-- Statistics Bento Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-stack-md mb-stack-lg">
+<!-- Days to Wedding -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center justify-center text-center relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-primary-container/10 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-caption text-secondary mb-2 uppercase tracking-widest">Days to Wedding</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">142</span>
+<div class="w-full h-1 bg-surface-container mt-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3"></div>
+</div>
+</div>
+<!-- RSVPs Confirmed -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center justify-center text-center relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-secondary-container/10 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-caption text-secondary mb-2 uppercase tracking-widest">RSVPs Confirmed</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg text-secondary">88%</span>
+<span class="font-body-md text-caption text-on-surface-variant mt-2">132 / 150 guests</span>
+</div>
+<!-- Total Guests -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center justify-center text-center relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-primary-container/10 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-caption text-secondary mb-2 uppercase tracking-widest">Total Guests</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary">150</span>
+<span class="font-body-md text-caption text-on-surface-variant mt-2">+12 since last week</span>
+</div>
+<!-- Website Visits -->
+<div class="glass-card p-stack-lg rounded-xl flex flex-col items-center justify-center text-center relative overflow-hidden group">
+<div class="absolute -top-4 -right-4 w-16 h-16 bg-secondary-container/10 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-caption text-secondary mb-2 uppercase tracking-widest">Website Visits</span>
+<span class="font-display-lg text-display-lg-mobile md:text-display-lg text-secondary">1,240</span>
+<span class="font-body-md text-caption text-on-surface-variant mt-2">Active now: 4</span>
+</div>
+</section>
+<!-- Main Dashboard Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-stack-lg">
+<!-- RSVP Analytics Widget (Left) -->
+<div class="lg:col-span-2 space-y-stack-lg">
+<div class="glass-card p-stack-lg rounded-xl min-h-[400px] flex flex-col">
+<div class="flex items-center justify-between mb-stack-lg">
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">RSVP Trends</h4>
+<p class="font-body-md text-caption text-on-surface-variant">Daily growth of confirmations</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 rounded-full border border-primary/20 text-caption font-label-md text-primary">Weekly</span>
+<span class="px-3 py-1 rounded-full bg-surface-container text-caption font-label-md text-on-surface-variant">Monthly</span>
+</div>
+</div>
+<!-- Simulated Chart Area -->
+<div class="flex-1 w-full bg-surface-container-low/50 rounded-lg relative flex items-end justify-between px-6 pb-12 gap-2 group">
+<!-- Just visual bars for a luxury feel without full library -->
+<div class="w-12 bg-primary-container/40 rounded-t-full h-[30%] hover:h-[35%] transition-all duration-500"></div>
+<div class="w-12 bg-primary-container/60 rounded-t-full h-[45%] hover:h-[50%] transition-all duration-500"></div>
+<div class="w-12 bg-primary-container/40 rounded-t-full h-[25%] hover:h-[30%] transition-all duration-500"></div>
+<div class="w-12 bg-primary-container/80 rounded-t-full h-[65%] hover:h-[70%] transition-all duration-500"></div>
+<div class="w-12 bg-secondary-container/60 rounded-t-full h-[55%] hover:h-[60%] transition-all duration-500"></div>
+<div class="w-12 bg-primary h-[85%] rounded-t-full relative">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">Peak Day</div>
+</div>
+<div class="w-12 bg-primary-container/30 rounded-t-full h-[40%] hover:h-[45%] transition-all duration-500"></div>
+<!-- X-Axis Labels -->
+<div class="absolute bottom-4 left-0 w-full flex justify-between px-6">
+<span class="text-[10px] font-label-md text-on-surface-variant">MON</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">TUE</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">WED</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">THU</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">FRI</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">SAT</span>
+<span class="text-[10px] font-label-md text-on-surface-variant">SUN</span>
+</div>
+</div>
+</div>
+<!-- Quick Actions Section -->
+<div class="glass-card p-stack-lg rounded-xl">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-stack-md">Quick Actions</h4>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-stack-md">
+<button class="flex flex-col items-center justify-center p-stack-lg rounded-xl bg-primary-container/10 border border-primary/20 hover:bg-primary-container/20 transition-all group">
+<span class="material-symbols-outlined text-primary text-[32px] mb-2 group-hover:scale-110 transition-transform">language</span>
+<span class="font-label-md text-label-md text-primary">Edit Website</span>
+</button>
+<button class="flex flex-col items-center justify-center p-stack-lg rounded-xl bg-secondary-container/10 border border-secondary/20 hover:bg-secondary-container/20 transition-all group">
+<span class="material-symbols-outlined text-secondary text-[32px] mb-2 group-hover:scale-110 transition-transform">send</span>
+<span class="font-label-md text-label-md text-secondary">Send Invites</span>
+</button>
+<button class="flex flex-col items-center justify-center p-stack-lg rounded-xl bg-surface-container border border-outline-variant/30 hover:bg-surface-container-high transition-all group">
+<span class="material-symbols-outlined text-on-surface-variant text-[32px] mb-2 group-hover:scale-110 transition-transform">person_add</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Add Guest</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Activity & Events (Right) -->
+<div class="space-y-stack-lg">
+<!-- Recent Activity -->
+<div class="glass-card p-stack-lg rounded-xl">
+<div class="flex items-center justify-between mb-stack-md">
+<h4 class="font-headline-md text-headline-md text-on-surface">Recent Activity</h4>
+<span class="material-symbols-outlined text-on-surface-variant/40">history</span>
+</div>
+<div class="space-y-stack-md">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex flex-col">
+<p class="font-body-md text-body-md text-on-surface">New RSVP from <span class="font-semibold">The Miller Family</span></p>
+<p class="text-caption text-on-surface-variant">10 minutes ago</p>
+</div>
+</div>
+<div class="divider-fade opacity-20"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">image</span>
+</div>
+<div class="flex flex-col">
+<p class="font-body-md text-body-md text-on-surface">Gallery updated: <span class="font-semibold">Venue Photos</span></p>
+<p class="text-caption text-on-surface-variant">2 hours ago</p>
+</div>
+</div>
+<div class="divider-fade opacity-20"></div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]" style="font-variation-settings: 'FILL' 1;">mail</span>
+</div>
+<div class="flex flex-col">
+<p class="font-body-md text-body-md text-on-surface">Guest <span class="font-semibold">Linda Carter</span> asked a question</p>
+<p class="text-caption text-on-surface-variant">Yesterday</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-stack-md py-3 text-caption font-label-md text-primary uppercase tracking-widest hover:underline">View All Activity</button>
+</div>
+<!-- Upcoming Events -->
+<div class="glass-card p-stack-lg rounded-xl relative overflow-hidden">
+<!-- Subtle Background Accent -->
+<div class="absolute -right-10 -bottom-10 opacity-5 rotate-12">
+<span class="material-symbols-outlined text-[160px] text-primary">calendar_today</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-stack-md">Upcoming Events</h4>
+<div class="space-y-stack-md relative z-10">
+<!-- Event 1 -->
+<div class="p-stack-md bg-surface/50 rounded-lg border border-outline-variant/10">
+<div class="flex items-center justify-between mb-1">
+<span class="px-2 py-1 bg-primary text-white text-[10px] font-label-md rounded uppercase">Nov 05</span>
+<span class="text-caption text-on-surface-variant">14:00 PM</span>
+</div>
+<p class="font-body-md font-semibold text-on-surface">Final Dress Fitting</p>
+<p class="text-caption text-on-surface-variant">Elite Bridal Studio</p>
+</div>
+<!-- Event 2 -->
+<div class="p-stack-md bg-surface/50 rounded-lg border border-outline-variant/10">
+<div class="flex items-center justify-between mb-1">
+<span class="px-2 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-label-md rounded uppercase">Nov 12</span>
+<span class="text-caption text-on-surface-variant">11:30 AM</span>
+</div>
+<p class="font-body-md font-semibold text-on-surface">Catering Tasting</p>
+<p class="text-caption text-on-surface-variant">Grand Rose Manor</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl border-t border-outline-variant/10 bg-surface-bright py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-col items-center gap-stack-md text-center">
+<h2 class="font-headline-md text-headline-md text-primary">WeddingHub</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption text-caption" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption text-caption" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption text-caption" href="#">Help Center</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption text-caption" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-caption text-secondary/60">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+</main>
+<!-- FAB (Only on specific screens, but dashboard is primary) -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-white rounded-full shadow-lg shadow-primary/20 flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50 group">
+<span class="material-symbols-outlined">add</span>
+<span class="absolute right-16 bg-on-surface text-white py-2 px-4 rounded-lg text-caption font-label-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Quick Add Task</span>
+</button>
+<script>
+        // Micro-interaction for hover effects on glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

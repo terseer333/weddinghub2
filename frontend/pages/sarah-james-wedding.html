@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WeddingHub - Timeless Elegance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#ffb2bc",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#4d4635",
+                        "outline": "#7f7663",
+                        "on-secondary-fixed-variant": "#70343e",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-highest": "#e3e2df",
+                        "inverse-surface": "#2f312e",
+                        "on-tertiary-fixed-variant": "#574144",
+                        "surface-container-high": "#e9e8e4",
+                        "on-tertiary-container": "#554042",
+                        "tertiary-fixed-dim": "#debfc2",
+                        "surface": "#faf9f5",
+                        "tertiary": "#70585b",
+                        "tertiary-fixed": "#fbdbde",
+                        "on-surface": "#1b1c1a",
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d0c5af",
+                        "surface-dim": "#dbdad6",
+                        "on-secondary-fixed": "#3a0915",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-container": "#7a3c46",
+                        "surface-container": "#efeeea",
+                        "on-primary-fixed": "#241a00",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-background": "#1b1c1a",
+                        "surface-tint": "#735c00",
+                        "inverse-primary": "#e9c349",
+                        "primary-fixed-dim": "#e9c349",
+                        "primary": "#735c00",
+                        "surface-container-low": "#f4f4f0",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#281719",
+                        "secondary": "#8c4b55",
+                        "inverse-on-surface": "#f2f1ed",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#574500",
+                        "background": "#faf9f5",
+                        "primary-container": "#d4af37",
+                        "secondary-container": "#feaab6",
+                        "on-primary-container": "#554300",
+                        "tertiary-container": "#c9acaf"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-xl": "64px",
+                        "stack-sm": "8px",
+                        "stack-xs": "4px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "stack-md": "16px",
+                        "container-max": "1280px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Montserrat"],
+                        "caption": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<link rel="stylesheet" href="../assets/css/sarah-james-wedding.css"/>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container">
+<!-- Top Navigation Anchor (Shared Component Mapping) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 flex items-center justify-between px-margin-mobile md:px-margin-desktop h-20 shadow-sm shadow-primary/10 transition-all duration-300">
+<h1 class="font-display-lg text-display-lg-mobile text-primary tracking-tight">WeddingHub</h1>
+<div class="flex gap-4 items-center">
+<button class="material-symbols-outlined text-primary text-2xl active:scale-95 transition-transform" data-icon="menu">menu</button>
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center overflow-hidden border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="A refined circular profile avatar of a bride-to-be with soft, ethereal lighting, following the ivory and rose gold aesthetic of the wedding platform. The background is a blurred garden scene with warm sunlight filters." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3xHvfXIYNLgwaEHfWBBEcuolxHQNvh0jgs1HTpCftUdnJBO7sSF_j1gFtyokS8_wnCgZQ66Sgmeozh6XzbKL5fcywaf2mryXcP67LUJg4F-5pOW50ZeNWwVHyKnnZfrmSTjTiUknxwp22BHpaTVTfMwvl1wyIU9ihDABv4WHSDYJ-GkpDdSjy5YYe-QzsA9-dOBEvAwaVZT67TLNljrO_dnQ8ZvNFxvkqfbli1CNYOOjL8pHfQSQBTp_XAn2dyA6_4Beg5rZZjQ"/>
+</div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-end pb-stack-xl overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover transform scale-105" id="hero-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgncZlH14kBWyUNMoBP3Xpl_GMJlQgHiWeHM9bEigs3R3o0xryWmmSVgcqXjBQSLRBnAreQuGbvlLL84wunEOcj7SvQCNN5WOB0a9zgOJZSK4QsJNvVJRfZWXVZ3ILS_A2dKLcUFSthDfDjtKSJBDiqWlRkNyAgSEbLRZZwRYsdUCm3jliKpWCDtg8zLvPp0aWwfPLCAdP5L8vysCyGg1Pom8-ZpH_sRcSWResuba0gk1k4RnsTQKVbRQv53GyOV9dT4T94-VMLg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1b1c1a]/60 via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-mobile w-full text-white text-center fade-in-up">
+<p class="font-label-md text-label-md uppercase tracking-[0.3em] mb-stack-sm text-secondary-fixed">Save The Date</p>
+<h2 class="font-display-lg-mobile text-display-lg-mobile mb-stack-md italic leading-tight">Julian &amp; Isabella</h2>
+<div class="w-12 h-[1px] bg-white/40 mx-auto mb-stack-md"></div>
+<p class="font-headline-md text-headline-md font-light mb-stack-lg">September 24, 2024 • Tuscany</p>
+<a class="inline-block px-10 py-4 bg-gradient-to-b from-primary-container to-primary text-on-primary-container font-label-md rounded-full shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-all" href="#rsvp">
+                RSVP NOW
+            </a>
+</div>
+</section>
+<!-- Countdown Timer -->
+<section class="py-stack-lg bg-surface flex justify-center">
+<div class="glass-card rounded-2xl p-stack-lg w-[90%] max-w-lg flex justify-around text-center border-outline-variant/20">
+<div class="flex flex-col">
+<span class="font-display-lg-mobile text-primary leading-none" id="days">124</span>
+<span class="font-caption text-on-surface-variant uppercase tracking-widest mt-2">Days</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg-mobile text-primary leading-none" id="hours">08</span>
+<span class="font-caption text-on-surface-variant uppercase tracking-widest mt-2">Hours</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg-mobile text-primary leading-none" id="minutes">42</span>
+<span class="font-caption text-on-surface-variant uppercase tracking-widest mt-2">Mins</span>
+</div>
+</div>
+</section>
+<!-- Our Story Timeline -->
+<section class="py-stack-xl px-margin-mobile">
+<div class="text-center mb-stack-lg">
+<span class="font-label-md text-secondary tracking-[0.2em] uppercase">The Journey</span>
+<h3 class="font-headline-lg-mobile text-primary mt-2">Our Love Story</h3>
+<div class="divider-fade w-32 mx-auto mt-4"></div>
+</div>
+<div class="space-y-stack-xl relative before:absolute before:left-[19px] before:top-4 before:bottom-4 before:w-[1px] before:bg-outline-variant/30">
+<!-- Story Item 1 -->
+<div class="relative pl-12 flex flex-col gap-2">
+<div class="absolute left-0 top-0 w-10 h-10 rounded-full glass-card flex items-center justify-center border-primary-container/30">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="favorite">favorite</span>
+</div>
+<p class="font-label-md text-secondary">October 2018</p>
+<h4 class="font-headline-md text-on-surface">The First Hello</h4>
+<p class="font-body-md text-on-surface-variant leading-relaxed">It started in a small coffee shop in Brooklyn. Julian forgot his umbrella, and Isabella had one to spare. A simple gesture that sparked a lifetime of laughter.</p>
+</div>
+<!-- Story Item 2 -->
+<div class="relative pl-12 flex flex-col gap-2">
+<div class="absolute left-0 top-0 w-10 h-10 rounded-full glass-card flex items-center justify-center border-primary-container/30">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="flight">flight</span>
+</div>
+<p class="font-label-md text-secondary">August 2021</p>
+<h4 class="font-headline-md text-on-surface">The Many Adventures</h4>
+<p class="font-body-md text-on-surface-variant leading-relaxed">From the peak of Mont Blanc to the silent beaches of Bali, our passports grew as fast as our love for each other's company.</p>
+</div>
+<!-- Story Item 3 -->
+<div class="relative pl-12 flex flex-col gap-2">
+<div class="absolute left-0 top-0 w-10 h-10 rounded-full glass-card flex items-center justify-center border-primary-container/30">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="diamond" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<p class="font-label-md text-secondary">December 2023</p>
+<h4 class="font-headline-md text-on-surface">The Forever Promise</h4>
+<p class="font-body-md text-on-surface-variant leading-relaxed">Under the winter stars of Lake Como, Julian asked the question Isabella had already answered in her heart years ago.</p>
+</div>
+</div>
+</section>
+<!-- Event Details Cards -->
+<section class="py-stack-xl bg-surface-container-low px-margin-mobile">
+<h3 class="font-headline-lg-mobile text-center text-on-surface mb-stack-lg">Where &amp; When</h3>
+<div class="space-y-stack-md max-w-md mx-auto">
+<!-- Ceremony -->
+<div class="glass-card rounded-3xl p-stack-lg border border-outline-variant/30 shadow-soft">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="church">church</span>
+<h4 class="font-headline-md text-on-surface">The Ceremony</h4>
+</div>
+<div class="space-y-2 mb-stack-md">
+<p class="font-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                        4:00 PM - 5:00 PM
+                    </p>
+<p class="font-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        Villa del Balbianello, Lenno
+                    </p>
+</div>
+<button class="w-full py-3 border border-secondary text-secondary rounded-xl font-label-md hover:bg-secondary/5 transition-colors flex items-center justify-center gap-2" onclick="window.open('https://maps.google.com/?q=Villa+del+Balbianello', '_blank')">
+                    VIEW MAP <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+<!-- Reception -->
+<div class="glass-card rounded-3xl p-stack-lg border border-outline-variant/30 shadow-soft">
+<div class="flex items-center gap-3 mb-stack-md">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="celebration">celebration</span>
+<h4 class="font-headline-md text-on-surface">The Reception</h4>
+</div>
+<div class="space-y-2 mb-stack-md">
+<p class="font-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                        6:30 PM - 12:00 AM
+                    </p>
+<p class="font-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        Grand Hotel Tremezzo Garden
+                    </p>
+</div>
+<button class="w-full py-3 border border-secondary text-secondary rounded-xl font-label-md hover:bg-secondary/5 transition-colors flex items-center justify-center gap-2" onclick="window.open('https://maps.google.com/?q=Grand+Hotel+Tremezzo', '_blank')">
+                    VIEW MAP <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Gallery Masonry -->
+<section class="py-stack-xl px-margin-mobile bg-surface">
+<h3 class="font-headline-lg-mobile text-center text-on-surface mb-stack-lg">Moments Captured</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="rounded-2xl overflow-hidden glass-card p-1">
+<img class="w-full aspect-[4/5] object-cover rounded-xl" data-alt="A cinematic, soft-focus candid shot of a happy couple Julian and Isabella walking through a golden wheat field during sunset. The lighting is warm and ethereal, highlighting the romantic champagne and rose gold color palette of the wedding brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6AKW09EdGO_Fhe9e0G8hBkynLUtpS6hH3xqm660LN5I3aTDnikla27s9Ey79AmDntb5ZmjQH4ehV-UHoDakMiLKyO2770deGjAXFksWkRD45_C8bDBvpKApGkGmvxj24tpj1d6yp59agDqvZe3-1SZyNyxgoY5lvyWS309JTOHpFd1zkNlr3bBeTr0LtK2L-YZY5uPl8s-7YVMaiT-BCaxSuh62WPePHaT1eOVMMYzmoh2qCd4dcisxK02RjTsx9L6DPFBEWYHA"/>
+</div>
+<div class="rounded-2xl overflow-hidden glass-card p-1">
+<img class="w-full aspect-square object-cover rounded-xl" data-alt="Detail shot of an elegant wedding invitation with gold foil lettering resting on a bed of pale pink roses. High-end editorial photography style with shallow depth of field and soft ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjzINTqGCwrnyg4KxgEEXYG1Mi_AX10E0OQXyJgPYhaBI3_NN_ffR4DwSdNeo0uCkXjwyyf3AQZMgDsHX9h4nx1jwiP5ndN8HlwuLRJv4Nev0ZnNCWY_SPcH_ypFlvXoYF1i9ocb-T5AI4aVyFQvk2xYqgW-c8oOh1Y8ucSGEBw-Kx_lxI68ubAfVnov1f4zAqiVxH6es8uLqhVQLD_SLjMtkqqYcrY23GPhMRgfr5szYM06xXeW-XqPrK6Fsrb3YiwHL_xFQdeQ"/>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="rounded-2xl overflow-hidden glass-card p-1">
+<img class="w-full aspect-square object-cover rounded-xl" data-alt="A breathtaking view of a wedding dinner setup at night with thousands of hanging fairy lights over long wooden tables decorated with white florals and gold accents. The atmosphere is magical, luxury, and serene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlhZ58tt2NiY4Sl2wkfESwpfN-kVMuzGz25TNxSItbVhKHR1OB8WG7SHrREX4hjUCpoo_OSmDLeIlZBs9M7qJ6CTGF50Z4LJP_aghTcZeoLAGOQupQc10jsiMEXusYOcguznhvl9Q4QIjGbqGz_-VUtG_WFqAHlpSWHo19rOKUAFBGa6LvuH46mhWjjQUeAqpuSvMqh-o1p6XKe6rdfl3SfM7URJ1it5E1mpytnG0vkDyWibxrLoObCSOb8tRMmr6SqrCHEWeHJg"/>
+</div>
+<div class="rounded-2xl overflow-hidden glass-card p-1">
+<img class="w-full aspect-[4/5] object-cover rounded-xl" data-alt="Close up of a groomJulian adjusting his champagne colored suit jacket in front of a mirror with classic Italian architecture in the background. Soft morning light, luxury boutique feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlg59mSiNESsjzktqplAPRHGTNq4lYX9wVqooJmOrt07V5Hq2bUoLVTy56x5I-gRxO_MMiBiG8AH0sPIG70XjXXfVRAcxcaZGuiM4qFWei51pZM2ec-Zu-NSnzQQJny5HHYVODkzlXdl8K0vNihMoFQqF3-4R5OteVliDJWdl6Zb7C4-g-VtQwh-E-6wxCrlA3Uc-r5VxTBoYADKwxWJXpltrwTue1i-PSFC3tyiekxiubfF5jcMw00KmjreJXcBy0fRVD5tAP5w"/>
+</div>
+</div>
+</div>
+</section>
+<!-- RSVP Section -->
+<section class="py-stack-xl px-margin-mobile bg-secondary-fixed/30 backdrop-blur-sm" id="rsvp">
+<div class="glass-card rounded-[40px] p-stack-lg border border-white/40 shadow-2xl shadow-secondary/20">
+<div class="text-center mb-stack-md">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4" data-icon="mark_as_unread">mark_as_unread</span>
+<h3 class="font-headline-lg-mobile text-primary">Join Our Celebration</h3>
+<p class="font-body-md text-on-surface-variant mt-2">Kindly respond by August 1st, 2024</p>
+</div>
+<form class="space-y-stack-md mt-stack-md" onsubmit="event.preventDefault(); window.location.href = 'rsvp-confirmation.html';">
+<div class="space-y-1">
+<label class="font-label-md text-on-surface-variant ml-2">Full Name</label>
+<input class="w-full bg-white/50 border-0 border-b-2 border-outline-variant/30 focus:border-primary focus:ring-0 rounded-t-xl transition-all font-body-md py-3 px-4" placeholder="Your Name" type="text"/>
+</div>
+<div class="flex gap-4">
+<div class="flex-1 space-y-1">
+<label class="font-label-md text-on-surface-variant ml-2">Attendance</label>
+<select class="w-full bg-white/50 border-0 border-b-2 border-outline-variant/30 focus:border-primary focus:ring-0 rounded-t-xl font-body-md py-3 px-4">
+<option>Accepts with Pleasure</option>
+<option>Declines with Regret</option>
+</select>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-on-surface-variant ml-2">Dietary Requirements</label>
+<textarea class="w-full bg-white/50 border-0 border-b-2 border-outline-variant/30 focus:border-primary focus:ring-0 rounded-t-xl font-body-md py-3 px-4" placeholder="Vegetarian, Nut Allergies, etc." rows="2"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-label-md rounded-full shadow-xl shadow-primary/30 hover:brightness-110 active:scale-95 transition-all mt-4" type="submit">
+                    SUBMIT RSVP
+                </button>
+</form>
+</div>
+</section>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-stack-xl bg-surface-bright border-t border-outline-variant/10 max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col items-center gap-stack-md">
+<h2 class="font-headline-md text-primary">WeddingHub</h2>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption" href="#">Help Center</a>
+<a class="text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100 font-caption" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-secondary text-center opacity-80">© 2024 WeddingHub. A boutique experience.</p>
+</footer>
+<!-- FAB for RSVP (Suppressed on RSVP Section itself) -->
+<button class="fixed bottom-margin-mobile right-margin-mobile w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center z-40 transition-all duration-300 transform scale-100 hover:scale-110 active:scale-90 md:hidden" id="fab-rsvp">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+</button>
+<script>
+        // Simple countdown logic
+        function updateCountdown() {
+            const weddingDate = new Date('September 24, 2024 16:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+
+            document.getElementById('days').innerText = days;
+            document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+        }
+        setInterval(updateCountdown, 60000);
+        updateCountdown();
+
+        // Parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImg = document.getElementById('hero-img');
+            heroImg.style.transform = `scale(${1.05 + scrolled * 0.0002}) translateY(${scrolled * 0.1}px)`;
+            
+            // FAB visibility logic
+            const rsvpSection = document.getElementById('rsvp');
+            const fab = document.getElementById('fab-rsvp');
+            const rect = rsvpSection.getBoundingClientRect();
+            
+            if (rect.top <= window.innerHeight && rect.bottom >= 0) {
+                fab.classList.add('scale-0', 'opacity-0');
+            } else {
+                fab.classList.remove('scale-0', 'opacity-0');
+            }
+        });
+
+        // FAB Click
+        document.getElementById('fab-rsvp').addEventListener('click', () => {
+            document.getElementById('rsvp').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

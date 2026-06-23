@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wedding Analytics | WeddingHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#faf9f5",
+                    "primary-fixed": "#ffe088",
+                    "tertiary-fixed-dim": "#debfc2",
+                    "surface-bright": "#faf9f5",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "on-secondary": "#ffffff",
+                    "inverse-on-surface": "#f2f1ed",
+                    "tertiary-fixed": "#fbdbde",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-surface": "#1b1c1a",
+                    "surface-variant": "#e3e2df",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "on-surface-variant": "#4d4635",
+                    "surface-container": "#efeeea",
+                    "background": "#faf9f5",
+                    "secondary-container": "#feaab6",
+                    "on-secondary-fixed": "#3a0915",
+                    "on-tertiary-container": "#554042",
+                    "error": "#ba1a1a",
+                    "secondary": "#8c4b55",
+                    "outline": "#7f7663",
+                    "on-tertiary-fixed": "#281719",
+                    "tertiary-container": "#c9acaf",
+                    "inverse-primary": "#e9c349",
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "surface-tint": "#735c00",
+                    "surface-container-highest": "#e3e2df",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "tertiary": "#70585b",
+                    "surface-container-low": "#f4f4f0",
+                    "surface-container-high": "#e9e8e4",
+                    "primary-container": "#d4af37",
+                    "primary": "#735c00",
+                    "on-background": "#1b1c1a",
+                    "surface-dim": "#dbdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#7a3c46",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-primary-fixed-variant": "#574500",
+                    "inverse-surface": "#2f312e",
+                    "on-primary-fixed": "#241a00",
+                    "outline-variant": "#d0c5af",
+                    "on-primary-container": "#554300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "stack-xs": "4px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "stack-xl": "64px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "label-md": ["Montserrat"],
+                    "caption": ["Montserrat"],
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="../assets/css/wedding-analytics.css"/>
+
+  </head>
+<body class="font-body-md text-body-md selection:bg-primary-fixed/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10 h-20">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-full max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary active:scale-95 transition-transform" data-icon="menu">menu</button>
+<span class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary tracking-tight">WeddingHub</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Dashboard</a>
+<a class="text-primary font-bold" href="#">Analytics</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Guest List</a>
+</nav>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container active:scale-95 transition-transform cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a sophisticated woman with styled hair, wearing a high-end cream silk blouse. The background is a soft-focus minimalist interior with warm, luxurious lighting that complements the ivory and gold color palette of the UI. The overall mood is boutique, serene, and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdXQwlRCabMuAbsFpT2759RmHwcCz37N9eP8jftA1S-0pajqNNn7mDYJvUA-HfAmAKYUF23QFHe58QKUwyTEQ1LKXQVIa9ZUtt5_d_BS7gj3MOa-l6v_hn3nDmVSVXsKAR3OVbmobZG2WaEI_E0CeVqlCThPaLMrMR1sy5RWXUTzfTcKduwfER2cADvq-SekhW5PXaAoGFRf3a4hmb7hjfV1_33L2O8MpkqGdyjSMQOHYzYfUk165h0tIH4MIIiBrs1yFe0NprnQ"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-stack-xl px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Page Title & Header Section -->
+<section class="py-stack-lg flex flex-col md:flex-row md:items-end justify-between gap-stack-md">
+<div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">Wedding Analytics</h1>
+<p class="text-on-surface-variant font-body-md max-w-xl">A refined overview of your guest engagement, RSVP trends, and digital invitation performance.</p>
+</div>
+<button class="bg-gradient-to-b from-primary-container to-primary text-on-primary px-8 py-3 rounded-full font-label-md text-label-md shadow-lg shadow-primary/20 hover:opacity-90 transition-all active:scale-95">
+                Download Report
+            </button>
+</section>
+<!-- Summary Cards: Bento Grid Style -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-gutter mb-stack-xl">
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-gold flex flex-col">
+<span class="text-on-surface-variant font-label-md text-caption uppercase tracking-widest mb-2">Total Guests</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-headline-lg text-primary">184</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="group">group</span>
+</div>
+<div class="mt-auto pt-4 text-primary text-[10px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="trending_up">trending_up</span> +12 this week
+                </div>
+</div>
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-rose flex flex-col">
+<span class="text-on-surface-variant font-label-md text-caption uppercase tracking-widest mb-2">RSVP Rate</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-headline-lg text-secondary">82%</span>
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="check_circle">check_circle</span>
+</div>
+<div class="mt-auto pt-4 text-secondary text-[10px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span> 151/184 Responded
+                </div>
+</div>
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-gold flex flex-col">
+<span class="text-on-surface-variant font-label-md text-caption uppercase tracking-widest mb-2">Website Views</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-headline-lg text-primary">1,240</span>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="visibility">visibility</span>
+</div>
+<div class="mt-auto pt-4 text-primary text-[10px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="ads_click">ads_click</span> +24% vs last month
+                </div>
+</div>
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-rose flex flex-col">
+<span class="text-on-surface-variant font-label-md text-caption uppercase tracking-widest mb-2">Invitation Opens</span>
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-headline-lg text-secondary">94%</span>
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="mail">mail</span>
+</div>
+<div class="mt-auto pt-4 text-secondary text-[10px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="stars">stars</span> Exceptional engagement
+                </div>
+</div>
+</section>
+<!-- Charts Section -->
+<section class="grid grid-cols-1 lg:grid-cols-3 gap-gutter mb-stack-xl">
+<!-- RSVP Conversion Chart (Main) -->
+<div class="lg:col-span-2 glass-panel p-stack-lg rounded-xl soft-glow-gold">
+<div class="flex justify-between items-start mb-stack-lg">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">RSVP Growth</h3>
+<p class="text-on-surface-variant text-caption">Tracking responses over the wedding planning timeline.</p>
+</div>
+<div class="flex items-center gap-2 text-caption font-semibold uppercase tracking-widest text-outline">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span> Cumulative RSVPs
+                    </div>
+</div>
+<!-- Mock Chart Visualization -->
+<div class="relative h-64 w-full mt-8 flex items-end justify-between px-4">
+<div class="absolute inset-x-0 bottom-0 flex justify-between text-[10px] text-outline-variant font-medium uppercase tracking-tighter pt-4">
+<span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span>
+</div>
+<div class="absolute inset-0 flex items-end">
+<svg class="w-full h-full preserve-3d" viewbox="0 0 700 200">
+<path d="M0,180 Q100,160 200,130 T400,80 T600,40 T700,20" fill="none" stroke="#d4af37" stroke-width="3"></path>
+<path d="M0,180 Q100,160 200,130 T400,80 T600,40 T700,20 L700,200 L0,200 Z" fill="url(#goldGradient)" opacity="0.1"></path>
+<defs>
+<lineargradient id="goldGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#d4af37"></stop>
+<stop offset="100%" stop-color="transparent"></stop>
+</lineargradient>
+</defs>
+<circle cx="200" cy="130" fill="#d4af37" r="4"></circle>
+<circle cx="400" cy="80" fill="#d4af37" r="4"></circle>
+<circle cx="600" cy="40" fill="#d4af37" r="4"></circle>
+</svg>
+</div>
+</div>
+</div>
+<!-- Guest Composition -->
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-rose flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-1">Guest Breakdown</h3>
+<p class="text-on-surface-variant text-caption mb-stack-lg">Composition by relation type.</p>
+<div class="relative flex-1 flex items-center justify-center py-4">
+<!-- Semi-circle / Donut Visualization -->
+<div class="w-48 h-48 rounded-full border-[16px] border-surface-container relative flex items-center justify-center">
+<div class="absolute inset-0 border-[16px] border-secondary-container rounded-full" style="clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);"></div>
+<div class="absolute inset-0 border-[16px] border-primary-container rounded-full" style="clip-path: polygon(0 45%, 100% 45%, 100% 85%, 0 85%);"></div>
+<div class="text-center">
+<span class="block font-display-lg text-headline-md text-on-surface">184</span>
+<span class="text-caption uppercase text-outline">Total</span>
+</div>
+</div>
+</div>
+<div class="space-y-3 mt-4">
+<div class="flex justify-between items-center text-caption font-semibold">
+<div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary-container"></span> Bride's Family</div>
+<span>45%</span>
+</div>
+<div class="flex justify-between items-center text-caption font-semibold">
+<div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary-container"></span> Groom's Family</div>
+<span>40%</span>
+</div>
+<div class="flex justify-between items-center text-caption font-semibold">
+<div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-surface-container-highest"></span> Mutual Friends</div>
+<span>15%</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Data: Invitation Stats & Activity -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<!-- Invitation Performance -->
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-gold">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Digital Invitation Performance</h3>
+<div class="space-y-6">
+<div class="group">
+<div class="flex justify-between text-label-md mb-2">
+<span>Sent &amp; Delivered</span>
+<span class="text-primary">184 / 184</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-full"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between text-label-md mb-2">
+<span>Opened</span>
+<span class="text-secondary">173 / 184</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary-container w-[94%]"></div>
+</div>
+</div>
+<div class="group">
+<div class="flex justify-between text-label-md mb-2">
+<span>RSVP Actioned</span>
+<span class="text-primary">151 / 184</span>
+</div>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[82%]"></div>
+</div>
+</div>
+</div>
+<div class="mt-stack-lg grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-low rounded-lg border border-outline-variant/20">
+<p class="text-caption text-outline uppercase tracking-widest font-bold mb-1">Avg. Response Time</p>
+<p class="text-headline-md font-display-lg text-on-surface">3.2 <span class="text-body-md font-body-md">days</span></p>
+</div>
+<div class="p-4 bg-surface-container-low rounded-lg border border-outline-variant/20">
+<p class="text-caption text-outline uppercase tracking-widest font-bold mb-1">Device Type</p>
+<p class="text-headline-md font-display-lg text-on-surface">78% <span class="text-body-md font-body-md text-outline">Mobile</span></p>
+</div>
+</div>
+</div>
+<!-- Recent Activity -->
+<div class="glass-panel p-stack-lg rounded-xl soft-glow-rose">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface">Recent Activity</h3>
+<button class="text-primary font-label-md text-caption hover:underline">View All</button>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4 p-3 hover:bg-white/40 transition-colors rounded-lg cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="celebration">celebration</span>
+</div>
+<div>
+<p class="text-body-md font-semibold text-on-surface">New RSVP from The Miller Family</p>
+<p class="text-caption text-on-surface-variant">Attending: 4 adults, 2 children • 2 hours ago</p>
+</div>
+</div>
+<div class="fade-edge-divider"></div>
+<div class="flex gap-4 p-3 hover:bg-white/40 transition-colors rounded-lg cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</div>
+<div>
+<p class="text-body-md font-semibold text-on-surface">Guest Sarah Chen viewed the gallery</p>
+<p class="text-caption text-on-surface-variant">Browsed "Engagement Shoot" album • 5 hours ago</p>
+</div>
+</div>
+<div class="fade-edge-divider"></div>
+<div class="flex gap-4 p-3 hover:bg-white/40 transition-colors rounded-lg cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="edit_calendar">edit_calendar</span>
+</div>
+<div>
+<p class="text-body-md font-semibold text-on-surface">Meal preference updated</p>
+<p class="text-caption text-on-surface-variant">David Brooks changed selection to Vegan • Yesterday</p>
+</div>
+</div>
+<div class="fade-edge-divider"></div>
+<div class="flex gap-4 p-3 hover:bg-white/40 transition-colors rounded-lg cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed-dim text-on-secondary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="text-body-md font-semibold text-on-surface">Invitation bounced</p>
+<p class="text-caption text-error font-medium">Check email for: unclejim@gmail.com • 2 days ago</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-stack-xl border-t border-outline-variant/10 bg-surface-bright pb-24 md:pb-8">
+<div class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col items-center gap-stack-md">
+<span class="font-headline-md text-headline-md text-primary">WeddingHub</span>
+<div class="flex flex-wrap justify-center gap-8 text-on-surface-variant text-caption font-medium">
+<a class="hover:text-secondary transition-opacity" href="#">Privacy Policy</a>
+<a class="hover:text-secondary transition-opacity" href="#">Terms of Service</a>
+<a class="hover:text-secondary transition-opacity" href="#">Help Center</a>
+<a class="hover:text-secondary transition-opacity" href="#">Contact Us</a>
+</div>
+<p class="text-secondary opacity-80 font-caption mt-4">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-20 glass-panel border-t border-outline-variant/20 flex items-center justify-around px-margin-mobile z-50">
+<div class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Stats</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Guests</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Setup</span>
+</div>
+</nav>
+<script>
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.glass-panel').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+                card.style.transition = 'transform 0.3s cubic-bezier(0.2, 0, 0, 1)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

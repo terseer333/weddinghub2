@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Invitations & Stationery | WeddingHub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#ffb2bc",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "on-surface-variant": "#4d4635",
+                    "outline": "#7f7663",
+                    "on-secondary-fixed-variant": "#70343e",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#faf9f5",
+                    "surface-container-highest": "#e3e2df",
+                    "inverse-surface": "#2f312e",
+                    "surface-container-high": "#e9e8e4",
+                    "on-tertiary-fixed-variant": "#574144",
+                    "on-tertiary-container": "#554042",
+                    "tertiary-fixed-dim": "#debfc2",
+                    "surface": "#faf9f5",
+                    "tertiary": "#70585b",
+                    "tertiary-fixed": "#fbdbde",
+                    "on-surface": "#1b1c1a",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d0c5af",
+                    "surface-dim": "#dbdad6",
+                    "on-secondary-fixed": "#3a0915",
+                    "primary-fixed": "#ffe088",
+                    "on-secondary-container": "#7a3c46",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed": "#241a00",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffd9dd",
+                    "on-background": "#1b1c1a",
+                    "surface-tint": "#735c00",
+                    "primary-fixed-dim": "#e9c349",
+                    "inverse-primary": "#e9c349",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f4f4f0",
+                    "primary": "#735c00",
+                    "on-tertiary-fixed": "#281719",
+                    "secondary": "#8c4b55",
+                    "inverse-on-surface": "#f2f1ed",
+                    "surface-variant": "#e3e2df",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#574500",
+                    "background": "#faf9f5",
+                    "primary-container": "#d4af37",
+                    "tertiary-container": "#c9acaf",
+                    "secondary-container": "#feaab6",
+                    "on-primary-container": "#554300"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "stack-md": "16px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "gutter": "24px",
+                    "stack-xl": "64px",
+                    "stack-sm": "8px",
+                    "stack-xs": "4px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "label-md": ["Montserrat"],
+                    "caption": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<link rel="stylesheet" href="../assets/css/invitations-stationery.css"/>
+
+  </head>
+<body class="font-body-md overflow-x-hidden">
+<!-- TopAppBar Component -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary p-2 active:scale-95 transition-transform" data-icon="menu">menu</button>
+<span class="font-display-lg text-display-lg-mobile md:text-[32px] text-primary dark:text-primary-fixed tracking-tight">WeddingHub</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Dashboard</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Templates</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Guest List</a>
+<a class="text-primary dark:text-primary-fixed font-bold font-label-md text-label-md transition-colors duration-300" href="#">Invitations</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors duration-300" href="#">Settings</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/30 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A sophisticated professional portrait of a woman in a high-end luxury office setting. She has a serene expression and is wearing elegant business attire. The lighting is soft and golden, reflecting a boutique, premium atmosphere with creamy ivory and soft gold tones in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi6ODmWsBNDRugjFt5uKB-giJ6DeHqUDtWJLyh0im1mewEI1LN-3JBQ0VFqKlKu2uliYW3pWU941xMIfpgcM84jIdBEGZcED4CMDl8Q47WUEbn4UCAU7hEAuB6FsWgcd3hIlohEvKs58yXDdGUKzbATa4wptM2iVnQks2yj0Eq-TGZwHj9MWbajwRs8fDSL1MXNGUpIbVxP33asRmRwToCwRTvuvHLk6Nz-OeMZjd-02_FIBI6TnQphpyvl_uAW0U7wBcUD3rhkA"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative py-stack-xl px-margin-mobile md:px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-stack-lg">
+<div class="w-full md:w-1/2 z-10" data-aos="fade-up">
+<span class="font-label-md text-label-md text-secondary tracking-widest uppercase mb-4 block">Ethereal Artistry</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 leading-tight">Digital Grace, <br/>Physical Perfection.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-8">Elevate your wedding journey with our coordinated stationery suite. From instant digital RSVPs to hand-pressed paper menus, every touchpoint reflects your unique love story.</p>
+<div class="flex flex-wrap gap-4">
+<button class="btn-champagne px-8 py-4 rounded-full font-label-md text-label-md shadow-lg">Start Designing</button>
+<button class="px-8 py-4 rounded-full font-label-md text-label-md border border-secondary text-secondary hover:bg-secondary/5 transition-colors">View Catalog</button>
+</div>
+</div>
+<div class="w-full md:w-1/2 relative">
+<div class="glass-card rounded-[40px] p-4 relative z-10">
+<img class="rounded-[32px] w-full aspect-[4/5] object-cover" data-alt="A curated arrangement of high-end wedding invitations laid out on a silk fabric. The invitations feature delicate gold foil lettering in Playfair Display, floral embossing on thick ivory paper, and soft rose gold wax seals. The lighting is ethereal and bright, creating a sense of luxury and serene anticipation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2BVMx48hhO0qK7koEvL5VN2BGy0eRxBh95HgqitjL5rUN2wYn5rkuGHzE3j4__26tiQf0D5jhlPkB0TPsZ5g0ZEOZb1REDgzm1mP7Spj9fSMIR7G-oPukcD1lJHIHxf22pFpkGhYzx44idjCTw-S7v7omDOvj--PmSsYnrk2rf5Kf1-14vBPO7iktTAjQGTzZeWJd6SYKrvQsKTeZEJE_dVSWtXinIBlbarq-Z8_7bjljTxl3B7p0_MVzF0XsQVNRVpjDDZdNhg"/>
+</div>
+<!-- Decorative elements -->
+<div class="absolute -top-10 -right-10 w-48 h-48 bg-secondary-container/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</section>
+<!-- Mailing List Status Widget -->
+<section class="px-margin-mobile md:px-margin-desktop py-stack-lg bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="glass-card rounded-2xl p-stack-lg flex flex-col md:flex-row justify-around items-center gap-stack-md text-center">
+<div class="flex-1">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Drafts</h4>
+<p class="font-display-lg text-headline-lg text-primary">12</p>
+<div class="w-16 h-0.5 bg-outline-variant/30 mx-auto mt-2"></div>
+</div>
+<div class="w-px h-16 bg-outline-variant/20 hidden md:block"></div>
+<div class="flex-1">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Sent</h4>
+<p class="font-display-lg text-headline-lg text-secondary">148</p>
+<div class="w-16 h-0.5 bg-outline-variant/30 mx-auto mt-2"></div>
+</div>
+<div class="w-px h-16 bg-outline-variant/20 hidden md:block"></div>
+<div class="flex-1">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Opened</h4>
+<p class="font-display-lg text-headline-lg text-primary-container">124</p>
+<div class="w-16 h-0.5 bg-outline-variant/30 mx-auto mt-2"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Digital Invitation Suites -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Digital Invitation Suites</h2>
+<p class="font-body-md text-on-surface-variant">Seamless digital experiences with a premium touch.</p>
+</div>
+<button class="flex items-center gap-2 text-primary font-label-md text-label-md">
+                        Explore All <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Suite Card 1 -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A digital wedding invitation design titled 'The Serenity Suite'. It features a minimalist layout with soft watercolor textures in sage green and cream. The typography is a mix of elegant serif and modern sans-serif. The background is ivory, giving it a clean, premium look suited for a luxury SaaS interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnUNeRJAJNzqzoMQtppyS3lAQLMt_G4ns6uz-ERxWXdVKwcCv1nTSzK-CIJGeOVfWhuLx3QeoEZwCe5Bp4uojlkw3dfEQFti_mMFzTMz-pZcHpOZH4SQEgMZcfUOYtEclRpgbSShsgNZ9dewbKid1N4Szu6HMt9N-8ewV1OfNPgKb8VHKE42Z4NvGmITn9L3zx3l0DM5BNMbeSZtYDdUquWc44qZLrktEPtDmK-j5OAza3gTLHAUNDhefA330wJazpa1bSkO0BfQ"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">The Serenity Suite</h3>
+<button class="w-full py-3 rounded-full border border-primary text-primary font-label-md text-label-md group-hover:bg-primary group-hover:text-white transition-all">Customize</button>
+</div>
+</div>
+<!-- Suite Card 2 -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A luxury wedding invitation called 'Nocturne Collection'. The design features a deep navy blue background with intricate gold foil constellations and botanical sketches. The typography is bold and classic, utilizing Playfair Display for names. The aesthetic is moody, sophisticated, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4Q3emojLS-Fg0qq06rZd8rDxPMepbo0EAFaYnabXIUn3jJ3jNOCYqzmpOCAO4RdRHxnnsWxXxiYvPI7eymUA0mBXe32U4Dz50p7gz8N13viaP7aUh2y3bbMeTs0EXstgPln31lBtnasAP61kKzRcm06GCJhha85MtmYayi8IjkpLmreZXfkt9KBRYClBfgUobxu3bQ0d4_3v2rJuK2Uxuec28j8Zje6LUZWALf_q2SWFf93zaCHNkoitMXgBkoC9HJXTFJA7R6Q"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Nocturne Collection</h3>
+<button class="w-full py-3 rounded-full border border-primary text-primary font-label-md text-label-md group-hover:bg-primary group-hover:text-white transition-all">Customize</button>
+</div>
+</div>
+<!-- Suite Card 3 -->
+<div class="group relative overflow-hidden rounded-2xl glass-card transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An invitation design from the 'Gilded Garden' series. It features lush, colorful hand-painted floral borders and a central ivory panel with champagne gold text. The look is vibrant yet refined, perfect for an outdoor spring wedding. The lighting in the image is bright and airy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjKgtSMymylgAOot7i-0OKsSrALdYBb2r6zYi7uiipkt2QdLvpIXBdHTNxihFNPJ-uNDIES8BjyZ1LBv1BdoFz2bVlfnziaNHQRllk5mxBcZNmKnnClvBAzPEGuMsYlHllV5gcQy1z9pGILN7dN8HZfhKwBeb3kdBPc0GmJaHn3OD3x5ci_XmkCMSKsGwuhi9GbVtnr1k1oPaHBkQGJ3l-4g0ClvLz2weTcFqX_1fwXOTmwY3EFZAIjXNiad-SnLFKKnj4ToZYyg"/>
+</div>
+<div class="p-6 text-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Gilded Garden</h3>
+<button class="w-full py-3 rounded-full border border-primary text-primary font-label-md text-label-md group-hover:bg-primary group-hover:text-white transition-all">Customize</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customization Preview Area (Featured) -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop bg-surface-container-low">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col lg:flex-row gap-stack-xl items-center">
+<div class="w-full lg:w-3/5 relative">
+<div class="glass-card rounded-[32px] p-stack-lg shadow-2xl overflow-hidden">
+<div class="relative w-full aspect-video rounded-xl overflow-hidden border border-outline-variant/30">
+<img class="w-full h-full object-cover opacity-90" data-alt="A close-up high-resolution preview of a Save the Date wedding card. The design features a translucent vellum overlay with white ink calligraphy, held by a slim gold paperclip over a textured ivory base. The background shows a soft-focus garden scene. The overall aesthetic is ethereal, glassmorphic, and editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF3Zhw-_dDlPwJxZk9YLMyHAZHI4QckmBX_pmb-arHv3M4Iz_IlTpjpus6Bkv20Sevwsb-tOJUwHWariHomY8U9QP0ux6uG8cT6k1m3TCutt4bNd-nfG1azzN2CYlVHYSHL1j7boWVSlAiE5YqN-6cdt99pnKWFFjzMQMsa43LSk00YfTzHortV4dn8WlNsfgtUGMYM2cWLPg6KlJcmFUINJtxPeuyxke9DehB51G8sZW-sYyD1dwu4UpY91uJjUCvwJqfLontqA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent flex items-end p-stack-lg">
+<div class="text-white">
+<p class="font-label-md text-label-md uppercase tracking-[0.2em] mb-2">Featured Preview</p>
+<h2 class="font-display-lg text-headline-lg">Save The Date: Bloom</h2>
+</div>
+</div>
+</div>
+</div>
+<!-- Glass Floating Tools -->
+<div class="absolute -right-6 top-1/2 -translate-y-1/2 flex flex-col gap-4">
+<button class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-primary shadow-lg active:scale-90 transition-transform"><span class="material-symbols-outlined">zoom_in</span></button>
+<button class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-primary shadow-lg active:scale-90 transition-transform"><span class="material-symbols-outlined">layers</span></button>
+<button class="w-12 h-12 glass-card rounded-full flex items-center justify-center text-primary shadow-lg active:scale-90 transition-transform"><span class="material-symbols-outlined">text_fields</span></button>
+</div>
+</div>
+<div class="w-full lg:w-2/5">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Refine Every Detail</h2>
+<p class="font-body-lg text-on-surface-variant mb-8">Our intelligent design editor ensures your stationery is perfectly aligned. Adjust fonts, swap colors, and preview in real-time with our 3D visualization engine.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed-variant">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Curated Palettes</h4>
+<p class="font-caption text-caption text-on-surface-variant">Choose from 50+ designer-approved color ways.</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">font_download</span>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface">Editorial Typography</h4>
+<p class="font-caption text-caption text-on-surface-variant">Premium serif and script pairings for a classic look.</p>
+</div>
+</div>
+</div>
+<button class="btn-champagne w-full mt-10 py-4 rounded-xl font-label-md text-label-md uppercase tracking-widest">Open Editor</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Physical Stationery -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">The Physical Collection</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Complete your wedding aesthetic with high-quality printed essentials that match your digital theme perfectly.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Physical Item 1 -->
+<div class="p-4 glass-card rounded-2xl flex gap-6 items-center hover:border-primary/50 transition-colors">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A close-up of premium wedding dinner menus printed on heavy cream cardstock with a deckled edge and gold leaf detailing. The layout is elegant and minimalist, featuring a sophisticated serif font. The lighting is soft and warm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClfhzV34ak2IQbU3RMiDkX-TySo2uQlJtjG1URff-zO24NHHPYHBFTEAkecHOfSk3rSRj8IAVxnlIfhTOX31NvdWBgvAYvYrg80mYYlXoe_H7PlsNkJZJjaFwCGXaR72L89VVa6jGhEO2Brlw-7R5XWYXYjS6w8B9iBLL1hBIvmnAlYXnoCK_NBrLs2IB6jRQWa4w_ojGKTKZkMG9BnOobp-IpzvCd1q7lgMRlvNy8X5aoZ6PLA4KIbjeOso7Xkr0Dhbz5zI6V9g"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Dinner Menus</h4>
+<p class="font-caption text-caption text-on-surface-variant mb-2">Textured linen, gold foil accents</p>
+<span class="text-primary font-bold text-label-md">From $2.50 / ea</span>
+</div>
+</div>
+<!-- Physical Item 2 -->
+<div class="p-4 glass-card rounded-2xl flex gap-6 items-center hover:border-primary/50 transition-colors">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Elegant place cards with delicate script names, hand-written with a dip pen and gold ink. The cards are small, rectangular, and made from soft blush-pink premium paper, displayed on a wooden table with dried petals. High-end editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPVakpKEvouDgt9iPrkDAt7i8qsZ2Z4rgKByVTN6uO9GPG-IcDjGXnvnV-coh1jkjrXgUpFjCZEwCBgB3boy0gapUsdHsWoQo0c68PtV-DzJZw8ptwpP9nCwUNizpWSEP8W3Bk_J6n_R48bzryQLDtAZnuXUIfjucMtAhdn4pJmyVPiC8JLw8GNCvs5STQjKyETLwO3-zn-ix_lo1Jtoub8Ss10K5N303LjEg9MQNGiE9e2dfnjC38E4Xyh2_Ec_XfQ6lQm2P_Rw"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Place Cards</h4>
+<p class="font-caption text-caption text-on-surface-variant mb-2">Calligraphy finish, blush stock</p>
+<span class="text-primary font-bold text-label-md">From $1.20 / ea</span>
+</div>
+</div>
+<!-- Physical Item 3 -->
+<div class="p-4 glass-card rounded-2xl flex gap-6 items-center hover:border-primary/50 transition-colors">
+<div class="w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Set of 'Thank You' cards with matching envelopes. The cards feature a subtle embossed floral wreath and the words 'Thank You' in a refined script. The envelopes are lined with a gold pattern. The lighting is bright and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOJXsMKrqXvU34ZLstfmi3FZP8NoJT6gxDB-IUdbHouGSM84kMvjX6pUCD4UbFRkB0Rw25iQc2lwIj0sYHYb8HjkPKq_s7C6q02Cu2O3-B9WmWnwTZ7D5ArxI6YQi_WB_WwlSWqs98L_QCG2--P3TUdrJnh1BEzGkSQvm25gVusdxX82gffGBIWPzgbdrDd4t20BlmzZSA9iNGT7noYIIAHWCKUiPcJtY_PCiaBdMYT-xO7qO2nTI2DF1E_YOrmloRaTNDhzvLcQ"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Thank You Notes</h4>
+<p class="font-caption text-caption text-on-surface-variant mb-2">Embossed wreathes, gold liner</p>
+<span class="text-primary font-bold text-label-md">From $3.00 / ea</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-stack-xl px-margin-mobile md:px-margin-desktop">
+<div class="max-w-[1000px] mx-auto rounded-[40px] bg-primary relative overflow-hidden p-stack-lg md:p-stack-xl text-center text-white">
+<div class="relative z-10">
+<h2 class="font-display-lg text-headline-lg md:text-display-lg mb-6">Ready to announce your day?</h2>
+<p class="font-body-lg mb-10 opacity-90 max-w-xl mx-auto">Join 10,000+ couples who have managed their wedding journey with WeddingHub's luxury tools.</p>
+<button class="bg-white text-primary px-12 py-5 rounded-full font-label-md text-label-md uppercase tracking-widest hover:scale-105 transition-transform shadow-xl">Get Started Free</button>
+</div>
+<!-- Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full mt-stack-xl border-t border-outline-variant/10 bg-surface-bright dark:bg-surface-dim">
+<div class="max-w-container-max mx-auto px-margin-desktop py-stack-lg flex flex-col items-center gap-stack-md">
+<span class="font-headline-md text-headline-md text-primary">WeddingHub</span>
+<div class="flex flex-wrap justify-center gap-6 md:gap-12">
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Help Center</a>
+<a class="font-caption text-caption text-on-surface-variant hover:text-secondary transition-opacity opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+<p class="font-caption text-caption text-secondary dark:text-secondary-fixed-dim mt-4">© 2024 WeddingHub. A boutique experience.</p>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Scroll reveal header
+        let lastScrollTop = 0;
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        // Add subtle mouse-follow gradient to glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

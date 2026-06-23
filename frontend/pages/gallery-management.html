@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>WeddingHub Gallery Management</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#c9acaf",
+                        "outline-variant": "#d0c5af",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#554300",
+                        "tertiary-fixed-dim": "#debfc2",
+                        "on-secondary-fixed": "#3a0915",
+                        "inverse-surface": "#2f312e",
+                        "on-tertiary-fixed": "#281719",
+                        "on-background": "#1b1c1a",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-tint": "#735c00",
+                        "on-secondary-fixed-variant": "#70343e",
+                        "inverse-on-surface": "#f2f1ed",
+                        "secondary-fixed-dim": "#ffb2bc",
+                        "on-tertiary-container": "#554042",
+                        "background": "#faf9f5",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#735c00",
+                        "outline": "#7f7663",
+                        "on-primary-fixed": "#241a00",
+                        "surface-bright": "#faf9f5",
+                        "surface-container-low": "#f4f4f0",
+                        "on-secondary-container": "#7a3c46",
+                        "surface-container-highest": "#e3e2df",
+                        "surface-container-high": "#e9e8e4",
+                        "on-surface-variant": "#4d4635",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1b1c1a",
+                        "secondary": "#8c4b55",
+                        "on-tertiary-fixed-variant": "#574144",
+                        "surface": "#faf9f5",
+                        "secondary-container": "#feaab6",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#fbdbde",
+                        "inverse-primary": "#e9c349",
+                        "surface-container": "#efeeea",
+                        "secondary-fixed": "#ffd9dd",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#70585b",
+                        "surface-dim": "#dbdad6",
+                        "primary-container": "#d4af37",
+                        "primary-fixed": "#ffe088"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "32px",
+                        "margin-desktop": "64px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "stack-md": "16px",
+                        "margin-mobile": "20px",
+                        "stack-xl": "64px",
+                        "container-max": "1280px",
+                        "stack-xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Montserrat"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "caption": ["Montserrat"],
+                        "body-md": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "36px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<link rel="stylesheet" href="../assets/css/gallery-management.css"/>
+
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm shadow-primary/10 h-20">
+<div class="flex items-center justify-between px-margin-mobile md:px-margin-desktop h-full max-w-container-max mx-auto">
+<div class="flex items-center gap-stack-md">
+<button class="active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary text-2xl">menu</span>
+</button>
+<h1 class="font-display-lg text-headline-md text-primary tracking-tight">Gallery</h1>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-primary-container/30">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a sophisticated bride in a minimalist ivory silk wedding dress, soft natural light from a window, editorial photography style, warm golden tones, high-end wedding aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtTyUU2wdLA-DHiyus5WcvrxiJrinZyKIHuwDN___ySmvYWAF0AgtTOChv8Hw7vgpjYZxJFhkCynZWjVKTAqOO15fvW4bUyU8BIuACIsD9PKmPUaHpbAVCWTN1iU1nawVjaAoe-WlI7LV-mFyybFhFO1mFHFYin20Fb2OebpqXfI6Hmc0nAoV0jtQV2Ws9QM5B3_HfS3nNAoHBQGDDxgpE2sROBjOcwS4Zv1UxxcWI9Zh0wmLWw6eYb3XOVHnLjFZfR2MDybPC7Q"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Storage Stats Section -->
+<section class="mt-stack-lg">
+<div class="glass p-stack-lg rounded-xl soft-glow-primary flex flex-col md:flex-row md:items-center justify-between gap-stack-md">
+<div class="space-y-stack-xs">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Vault Storage</h3>
+<p class="font-body-lg text-body-lg text-on-surface">1.2 GB of 5 GB used</p>
+</div>
+<div class="flex-1 max-w-md w-full">
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container w-[24%] transition-all duration-1000 ease-out"></div>
+</div>
+<div class="flex justify-between mt-stack-xs">
+<span class="text-caption font-caption text-on-surface-variant">24% capacity</span>
+<a class="text-caption font-caption text-primary hover:underline transition-all" href="#">Upgrade Storage</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Upload Area -->
+<section class="mt-stack-xl">
+<div class="group relative cursor-pointer">
+<div class="absolute -inset-1 bg-gradient-to-b from-primary-container/20 to-transparent rounded-xl blur opacity-25 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative glass border-dashed border-2 border-outline-variant/40 rounded-xl p-stack-xl flex flex-col items-center justify-center text-center gap-stack-md hover:border-primary-container transition-colors duration-300">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center text-primary mb-stack-sm">
+<span class="material-symbols-outlined text-4xl">cloud_upload</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Add New Memories</h2>
+<p class="font-body-md text-on-surface-variant mt-stack-xs">Drag and drop your high-resolution files or tap to browse.</p>
+</div>
+<button class="mt-stack-md bg-gradient-to-b from-primary-container to-primary text-white font-label-md px-stack-lg py-stack-md rounded-full shadow-lg shadow-primary/20 active:scale-95 transition-all">
+                        Select Files
+                    </button>
+</div>
+</div>
+</section>
+<!-- Album Navigation -->
+<section class="mt-stack-xl overflow-x-auto hide-scrollbar">
+<div class="flex gap-stack-lg border-b border-outline-variant/20 min-w-max">
+<button class="pb-stack-md px-2 border-b-2 border-primary text-primary font-label-md transition-all">All Photos</button>
+<button class="pb-stack-md px-2 border-b-2 border-transparent text-on-surface-variant font-label-md hover:text-primary transition-all">Engagement</button>
+<button class="pb-stack-md px-2 border-b-2 border-transparent text-on-surface-variant font-label-md hover:text-primary transition-all">Wedding Day</button>
+<button class="pb-stack-md px-2 border-b-2 border-transparent text-on-surface-variant font-label-md hover:text-primary transition-all">Honeymoon</button>
+<button class="pb-stack-md px-2 border-b-2 border-transparent text-on-surface-variant font-label-md hover:text-primary transition-all">Bridal Shower</button>
+</div>
+</section>
+<!-- Media Grid -->
+<section class="mt-stack-lg">
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-gutter">
+<!-- Media Item 1 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A candid, high-end wedding photograph of a couple laughing under a floral arch during golden hour. Soft sun flare, ivory and champagne gold floral arrangements, romantic and airy atmosphere, film-like grain texture, luxury editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMZtVrCHDHwcSVF53linrsAotW6M2FK5iWyXBob9lEe01DATY2NONzhPpmw0lA6Nd_2k8mg45LHXVdSJRoQTTpvQ4wO95lctVmmiO7h6VBMTgAiyOSjetAtpTkqtOve6BCOROg8s3kqsfQ1wYgmc8yx8diSr5RKH2_6Cb95LZLIPt1QKCsmAA3KY9ajHMSX4B6JGRHiHJuYWLqw40TFxac0uvK68qiA2ulmA8kldGrwoHo03yeNzYxF1nQRnghCBecBDrilNfyYQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary focus:ring-primary/50 transition-all" type="checkbox"/>
+</div>
+<button class="absolute top-3 right-3 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-2xl">more_vert</span>
+</button>
+</div>
+<!-- Media Item 2 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A detailed macro shot of delicate diamond wedding rings resting on a piece of vintage cream stationery with gold calligraphy. Soft, ethereal lighting, shallow depth of field, warm ivory tones, luxurious and timeless aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1xrQoWpW9ayhFVeUIH65WeoaCvCwxvEcxO2zBrh1iZ9UGEQ7RvltPb10zST_KkIHfymqs7pppilVnkNQTc96IcE-816cyHo7qflT4ttFAC7HPMzmSgizQHYFqFsYKjTkZn8Taw045jLKsdZM2g3g5ypaxa36m8vjuxNYmkT8yIB0t0o7ECrjtUFGhMfC-R-8AUlolvolXOhmah1zN8F_wXzIbb8cZ3hdAH8SZGdu8aahF5UzVYdncZ2S6Hqfhc_R6b2ks0Vc-Ng"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 3 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An elegant wide shot of a luxury wedding reception in a glass marquee. Tables are decorated with tall white orchid arrangements and gold cutlery under a sea of fairy lights. Twilight blue sky visible through the glass, warm interior glow, sophisticated evening mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1heKZ7czGgUlkaLwW-KjPmsjytOcrAb4jjTAnk6MAZOOUFMunlgE120jvoTnpVTkomdU4ZIZ5fUH0Yh6ddW3V7Pabp46qHpf38dQ6Uex8mXyRmwf4E9caP4neskink2GnxxOD08qYVAmeeU9I_oJP_OdaJC-Y6XCQCyzq6HnGPJ7s9qYS6D-qD1xAy_cCqtLQB6VTr5T5TIcLpwjE3EJijOCNFc4QMs9jo8mg3ldqp2ajsKFHs4b_j2bVF0tHD6yrzgJ6duDJ-A"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 4 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A breathtaking portrait of a couple walking along a rugged coastline at sunrise. The bride's long veil flows in the wind. Soft pastel colors, epic scenery, romantic and ethereal mood, high-fashion wedding photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG_K31chLS9mhv7GWuZju6QIyyUhS-_B27HJDl01rzM9U_NlJHeWsC4tLJXqwAoByb8AZL-aKyJAoSJDqxHY4fxTlJocLNUfMsg4TT48CdcEojGRIGkRm6Yxx-FQNK7dShs9P9bCmieQ8Qv7d0ZsVgNDNZrVy5bS4eoHdTg_oc6wLJ_wwZXcfv7nWdtswOo04f1t_-BrKU8wUao1LFZQQSJKrJ9po-pZzrKY0q4BkRaofu4lDItgpIUWrj7vk4EHCvOmB4zxNxvQ"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 5 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A stylish black and white photograph of a groom adjusting his cufflinks in a marble-walled room. Moody shadows, classic tailoring, high-contrast, sophisticated and masculine editorial wedding style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsXWpyEbdXlD1Iux4XHh7y1jBIWsQU9NC8jC0Wa096ivPvK9LHPverWJdbonLb5SEwaDGjKDHYzAJpdLJrvGzNwrTASumZLNjDDLWcUMwcmSNsLqPI5XhrJPv2kgAygG3HNkWtjckvKM9u3NlYjYBGcN1MKa_ZpbuitByFgXeh3IRR3rP2fpH1yJvSrZdD5DuxqB_v0EkGQrRFFu_FFRwgwxQpYQvD2mjfoveKs0X7fA-lmIt51I374fGzeVyCCrQtBuwM1aAGgA"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 6 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close up shot of a tiered white wedding cake adorned with edible gold leaf and fresh blush roses. Set against a soft Ivory background, warm glowing lights in the distance, high-end pastry design, elegant and celebratory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ9O9MIPVag45UVrOxUG-kVJkkxUVd_xvp3xVLq4KmozQX7hnyLYmPuWcCtcLarocQmwB9uHioVucKJ8W1_cqSmFJPLxoyAVP_xmRbR3KHsLclofjfVEZz9g1qwcig0GGLdi8ODGDZVx0JYDvWENOSCf2JkklQ5b7JCzkta6a6bEPJF1yKCS6dpzDy9apAIjcvMZKoA5er7KgGUddrDCBDcn5ipnFWlU2QtiHi7C3qOae--JynO08RZDlJGGopD5R_gKytAIkmew"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 7 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Emotional shot of a bride and her father sharing a quiet moment before the ceremony. Soft natural light, intimate atmosphere, ivory silk textures, heartfelt and premium wedding storytelling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDl2HdeFIe2r8_lcxMyRSG6VK91nkUANXc14xwuIpnxB80BPyyyLtjXpT_Tccf1z0tCk7pcjU4nkM6v6LQsIUqcQvZIM3BafIonHYfvzJZKb7EL_PrmrNBWyTCD5br8QUFRuYPyf1J7VRGxYDFqbtvCDyOL3YwxVN2YmWqNxVc43rhCNXWlBXuPfhS0PLxR6Js9Fg0EV8zRX_G3Lof8LH2IX4mNzu3BfQaBqAlhnwABTW45xuPFk981oG-zrao4hKlczhC4MqOYyw"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+<!-- Media Item 8 -->
+<div class="group relative aspect-[4/5] rounded-xl overflow-hidden glass soft-glow-secondary">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Luxury wedding invitation suite laid out on a velvet tray. Champagne gold wax seal, embossed ivory paper, deckled edges, high-end flat lay photography with soft shadows and warm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmj0NqhCJCnA5S-NmLAfkjjA11gY__GsTIA93mzVI6NGEAu7-W33kdQEWs49gI4iGLAzmnghyBTBGmGu1TGcuZmMvxNXq4BQe4AGSdGTcxgNQ7yZ0szFGVMk9Ev54IUT1jS12Hyf8NpitD89dbXXAmSgUUD2nmfEtaeQdmfcOXG3D_YUfxd700wsFVM_ukf5t7BUMHuKJtw5wrER5CN0z2UI4WtI7fAizPOWoMRTPyrZ633LOHaLCZM1CnL8NAa6B1elg4HDX_fw"/>
+<div class="absolute top-3 left-3">
+<input class="w-5 h-5 rounded border-white/40 bg-white/20 backdrop-blur-md checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Action Bar (Floating) -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[90%] max-w-2xl z-40">
+<div class="glass rounded-full py-stack-md px-stack-lg flex items-center justify-between shadow-2xl shadow-primary/20 border border-primary-container/20">
+<div class="hidden md:flex gap-stack-md items-center">
+<span class="text-caption font-caption text-on-surface-variant px-4">0 Items Selected</span>
+</div>
+<div class="flex gap-stack-sm flex-1 md:flex-none justify-around md:justify-end">
+<button class="flex items-center gap-2 px-4 py-2 rounded-full hover:bg-primary-container/10 text-primary transition-all active:scale-95">
+<span class="material-symbols-outlined text-lg">create_new_folder</span>
+<span class="font-label-md text-label-md">Album</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full hover:bg-primary-container/10 text-primary transition-all active:scale-95">
+<span class="material-symbols-outlined text-lg">share</span>
+<span class="font-label-md text-label-md">Share</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-primary text-white shadow-md active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg">download</span>
+<span class="font-label-md text-label-md">Download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full bg-surface/90 backdrop-blur-xl border-t border-outline-variant/20 z-50 h-20 md:hidden">
+<div class="flex justify-around items-center h-full">
+<button class="flex flex-col items-center gap-1 text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-label-md">Dashboard</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-label-md">Guests</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span class="text-[10px] font-label-md">Gallery</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-label-md">Invites</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant active:scale-95 transition-all">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-label-md">Settings</span>
+</button>
+</div>
+</nav>
+<!-- Desktop Navigation Drawer (Simulation) -->
+<aside class="hidden lg:flex fixed left-0 top-20 h-[calc(100vh-5rem)] w-64 flex-col bg-surface-container-lowest/90 backdrop-blur-xl border-r border-outline-variant/20 py-stack-lg z-40">
+<nav class="flex flex-col gap-1 px-2">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-md text-label-md">Templates</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-md text-label-md">Guest List</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-container font-semibold transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">photo_library</span>
+<span class="font-label-md text-label-md">Gallery</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-md text-label-md">Invitations</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-6">
+<div class="glass p-4 rounded-xl text-center space-y-2">
+<p class="text-caption font-caption text-on-surface-variant">Need Help?</p>
+<button class="w-full py-2 rounded-full border border-primary text-primary font-label-md text-xs hover:bg-primary hover:text-white transition-all">Support</button>
+</div>
+</div>
+</aside>
+<script>
+        // Simple micro-interaction for selection
+        const checkBoxes = document.querySelectorAll('input[type="checkbox"]');
+        const selectionText = document.querySelector('.selection-count-text') || {innerText: ''};
+        
+        checkBoxes.forEach(cb => {
+            cb.addEventListener('change', () => {
+                const checkedCount = document.querySelectorAll('input[type="checkbox"]:checked').length;
+                const counterDisplay = document.querySelector('.text-caption.font-caption.px-4');
+                if (counterDisplay) {
+                    counterDisplay.innerText = `${checkedCount} Items Selected`;
+                }
+            });
+        });
+    </script>
+<script src="../assets/js/navigation.js"></script>
+</body></html>

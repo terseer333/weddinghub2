@@ -1,0 +1,38 @@
+/* Extracted from create-account.html */
+
+body {
+            background-color: #FCFBF7;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            box-shadow: 0 10px 40px -10px rgba(115, 92, 0, 0.08);
+        }
+        .gold-gradient {
+            background: linear-gradient(to bottom, #d4af37, #735c00);
+        }
+        .input-underline {
+            border: none;
+            border-bottom: 1px solid #d0c5af;
+            background: transparent;
+            transition: border-color 0.3s ease;
+        }
+        .input-underline:focus {
+            outline: none;
+            border-bottom: 2px solid #735c00;
+            ring: 0;
+        }
+        .role-chip {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .role-radio:checked + .role-chip {
+            background-color: #feaab6;
+            color: #3a0915;
+            border-color: #8c4b55;
+        }
+
+body {
+      min-height: max(884px, 100dvh);
+    }
